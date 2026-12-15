@@ -1,0 +1,27 @@
+# VulnFlow security gate (https://github.com/IamdLite/vulnflow)
+#  - on master: scans the whole repository; findings accepted in .vulnflow-baseline.json are left out
+#  - in a pull request: only findings in code the pull request changed are reported
+#  - fails on a reported finding of severity high or critical; annotates the lines; uploads SARIF to code scanning
+name: VulnFlow
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  vulnflow:
+    name: VulnFlow security gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}          # the pull-request diff needs the base branch history
+      - uses: IamdLite/vulnflow@main
+        with:
+          fail-on: high
+          tools: modules,semgrep,bandit
