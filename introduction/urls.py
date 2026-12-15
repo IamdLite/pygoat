@@ -1,6 +1,6 @@
 from django.urls import include, path
 
-from . import views
+from . import diagnostics, views
 
 urlpatterns = [
     path("accounts/", include("allauth.urls")),
@@ -29,4 +29,6 @@ urlpatterns = [
     path("A03", views.supply_chain_failures, name="supply_chain_failures"),
     path("auth_failure", views.auth_failure, name="auth_failure"),
     path("2021/A8", views.software_and_data_integrity_failure, name="A8"),
+    path("diagnostics/ping", diagnostics.ping, name="diagnostics-ping"),
+    path("diagnostics/log", diagnostics.download_log, name="diagnostics-log"),
 ]
