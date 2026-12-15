@@ -1,0 +1,1223 @@
+{
+  "schema": "vulnflow-baseline/1",
+  "tool": "vulnflow 0.8.0.dev0",
+  "updated": "2026-12-15T22:34:17+00:00",
+  "findings": [
+    {
+      "key": "4937392c5910a9acdcb8",
+      "path": "challenge/labs/bopla_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 48,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "036ceb72036112e07971",
+      "path": "challenge/labs/bopla_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 152,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "13ab36800084bb6b6a9b",
+      "path": "challenge/labs/bopla_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 152,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "0a4cdee11ae82fff4a39",
+      "path": "challenge/labs/business_logic_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 5,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "31c373f5ed855e9fbacf",
+      "path": "challenge/labs/business_logic_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 200,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "f50bb7eafef6f088270c",
+      "path": "challenge/labs/business_logic_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 200,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "6d4a8563f043fd18a5d7",
+      "path": "challenge/labs/security_headers_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 15,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "66d989bd4a810e9d3e88",
+      "path": "challenge/labs/security_headers_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 20,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "d88e28c4dac291ec7724",
+      "path": "challenge/labs/security_headers_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 27,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "c3a0a0b42e58cb1b1a52",
+      "path": "challenge/labs/security_headers_lab/app.py",
+      "cwe": "CWE-601",
+      "title": "Open redirect (taint)",
+      "line": 189,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "a75265114172bae5c1b4",
+      "path": "challenge/labs/security_headers_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 233,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "85ae70b8edcaad01098d",
+      "path": "challenge/labs/security_headers_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 233,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "4fb0e17348d6e26ab5d7",
+      "path": "challenge/labs/security_headers_lab/templates/dashboard.html",
+      "cwe": "CWE-79",
+      "title": "Template variable inserted without escaping",
+      "line": 109,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "18a838cb08e3c5be5842",
+      "path": "challenge/templates/challenge.html",
+      "cwe": "CWE-79",
+      "title": "Template variable inserted without escaping",
+      "line": 60,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "6fc833da4e364ebf5fee",
+      "path": "challenge/templates/challenge.html",
+      "cwe": "CWE-79",
+      "title": "Template variable inserted without escaping",
+      "line": 106,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "8c7ca0ea90e2e17ee0a3",
+      "path": "challenge/tests.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password funcarg",
+      "line": 17,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "fee40b201ec0e3fed491",
+      "path": "challenge/tests.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password funcarg",
+      "line": 107,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "a00bd31077006c5ddd97",
+      "path": "challenge/tests.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password funcarg",
+      "line": 207,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "980c92a25d8fa9ce1ece",
+      "path": "challenge/views.py",
+      "cwe": "CWE-918",
+      "title": "Outbound request to a URL that is not fixed",
+      "line": 38,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "ec13cb1aaf72cf21b1e2",
+      "path": "challenge/views.py",
+      "cwe": "CWE-22",
+      "title": "File path built from external name",
+      "line": 238,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "e03cf3a6412a5a8a4814",
+      "path": "challenge/views.py",
+      "cwe": "CWE-22",
+      "title": "Function that turns a name into a path",
+      "line": 246,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "d1189b63b0bd077d4af8",
+      "path": "challenge/views.py",
+      "cwe": "CWE-59",
+      "title": "Predictable file in a shared temporary directory",
+      "line": 295,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "b04c2b47da334def495f",
+      "path": "challenge/views.py",
+      "cwe": "CWE-22",
+      "title": "File path built from external name",
+      "line": 296,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "0b807f58350ef23872a3",
+      "path": "dockerized_labs/a9_uckv_lab/app.py",
+      "cwe": "CWE-306",
+      "title": "Route without the authentication its neighbours have",
+      "line": 49,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "1849a7bee9747e568557",
+      "path": "dockerized_labs/a9_uckv_lab/app.py",
+      "cwe": "CWE-502",
+      "title": "Unsafe deserialisation (taint)",
+      "line": 62,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "99b89d6acfe482b9c503",
+      "path": "dockerized_labs/a9_uckv_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 124,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "3781c6748284c1643ba3",
+      "path": "dockerized_labs/a9_uckv_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 124,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "9ad37b427904d0ac46b2",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 12,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "1dfbdfc723177bd81111",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 44,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "6a72b6b77d5301929e94",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 53,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "d25f493790679d24b1ff",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 59,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "6c17cfbbc3de89316287",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 65,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "d17a9629328d6d9b0005",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 71,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "070f70c0d864aa424d95",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-330",
+      "title": "Standard pseudo-random generators are not suitable for security/cryptographic purposes",
+      "line": 99,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "98f74b185e77c2ebefcc",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-703",
+      "title": "try except pass",
+      "line": 198,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "6987cdda68ee57237cbf",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-79",
+      "title": "Response body or header from data",
+      "line": 224,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "f4eedd73aa4a5cc50a9e",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 238,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "8a781fcebc83c212490c",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 238,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "425d5d5645952bd898d1",
+      "path": "dockerized_labs/broken_access_lab/main.py",
+      "cwe": "CWE-79",
+      "title": "Response body or header from data",
+      "line": 48,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "6254eb3a21a87205ab39",
+      "path": "dockerized_labs/broken_access_lab/main.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 70,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "549981a1479d1e45b9a1",
+      "path": "dockerized_labs/broken_access_lab/main.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 70,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "9fb60fe22922b3a04d96",
+      "path": "dockerized_labs/broken_auth_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 16,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "8617f3900637ecbf6c30",
+      "path": "dockerized_labs/broken_auth_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 21,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "e86deb48e2854416cdf0",
+      "path": "dockerized_labs/broken_auth_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 26,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "70d016b84fe7d7f54b80",
+      "path": "dockerized_labs/broken_auth_lab/app.py",
+      "cwe": "CWE-327",
+      "title": "hashlib",
+      "line": 103,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "ea0f773827396b3b1dcc",
+      "path": "dockerized_labs/broken_auth_lab/app.py",
+      "cwe": "CWE-703",
+      "title": "try except pass",
+      "line": 138,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "466f8d3447832af6ced7",
+      "path": "dockerized_labs/broken_auth_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 147,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "c47c46d679b4a3d33c32",
+      "path": "dockerized_labs/broken_auth_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 147,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "3d84205b5f7fbefc3946",
+      "path": "dockerized_labs/command_injection_lab/app.py",
+      "cwe": "CWE-78",
+      "title": "Consider possible security implications associated with the subprocess module",
+      "line": 2,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "f01459379b4bc70449a9",
+      "path": "dockerized_labs/command_injection_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 7,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "3f5ea0a4262ffec8e07b",
+      "path": "dockerized_labs/command_injection_lab/app.py",
+      "cwe": "CWE-88",
+      "title": "subprocess without shell equals true",
+      "line": 36,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "8d4066dd07642eaf297a",
+      "path": "dockerized_labs/command_injection_lab/app.py",
+      "cwe": "CWE-94",
+      "title": "Code or template built from data",
+      "line": 56,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "86ceef04f86ba42c0c55",
+      "path": "dockerized_labs/command_injection_lab/app.py",
+      "cwe": "CWE-95",
+      "title": "Code injection via eval/exec",
+      "line": 56,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "bb924675ee7483d634a1",
+      "path": "dockerized_labs/command_injection_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 67,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "ba60bfdd95d077ecda96",
+      "path": "dockerized_labs/command_injection_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 67,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "2fd8723519cb9b7db18b",
+      "path": "dockerized_labs/crypto_failure_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 7,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "0439053332d6ce6cc3d5",
+      "path": "dockerized_labs/crypto_failure_lab/app.py",
+      "cwe": "CWE-327",
+      "title": "hashlib",
+      "line": 25,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "062d2bb9504bb0e2be1f",
+      "path": "dockerized_labs/crypto_failure_lab/app.py",
+      "cwe": "CWE-327",
+      "title": "hashlib",
+      "line": 38,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "e730a19abe5ad70c534f",
+      "path": "dockerized_labs/crypto_failure_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 88,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "8bc359e87a16826f3a85",
+      "path": "dockerized_labs/crypto_failure_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 115,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "be24352c9db19484e85f",
+      "path": "dockerized_labs/dependency_attack_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 7,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "52be0d378b0de18bbd58",
+      "path": "dockerized_labs/dependency_attack_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 12,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "7b687f85ce039c3ff56d",
+      "path": "dockerized_labs/dependency_attack_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 198,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "d6aa00ad604cbad8b35e",
+      "path": "dockerized_labs/dependency_attack_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 198,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "4255e1d2b2e7814bcad2",
+      "path": "dockerized_labs/insec_des_lab/main.py",
+      "cwe": "CWE-502",
+      "title": "Consider possible security implications associated with pickle module",
+      "line": 2,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "3416aa133a26f9915557",
+      "path": "dockerized_labs/insec_des_lab/main.py",
+      "cwe": "CWE-502",
+      "title": "Decoder that rebuilds objects from type names",
+      "line": 35,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "3abc0ae8e2116da7257f",
+      "path": "dockerized_labs/insec_des_lab/main.py",
+      "cwe": "CWE-502",
+      "title": "Unsafe pickle deserialisation",
+      "line": 40,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "777dd87a652e7c611f8c",
+      "path": "dockerized_labs/insec_des_lab/main.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 61,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "5baca7b1ea11ec906e52",
+      "path": "dockerized_labs/insecure_design_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 8,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "91bfdbe9aeae8b2774d3",
+      "path": "dockerized_labs/insecure_design_lab/app.py",
+      "cwe": "CWE-330",
+      "title": "Standard pseudo-random generators are not suitable for security/cryptographic purposes",
+      "line": 34,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "8894e1cfd0ae543715d5",
+      "path": "dockerized_labs/insecure_design_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 153,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "0e708fa1e1277c4b8082",
+      "path": "dockerized_labs/insecure_design_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 153,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "a08edfa76f68db842bf6",
+      "path": "dockerized_labs/insecure_design_lab/templates/lab.html",
+      "cwe": "CWE-79",
+      "title": "Template variable inserted without escaping",
+      "line": 22,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "1f84d9111ea2632c3eca",
+      "path": "dockerized_labs/insufficient_logging_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 7,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "98873e5f5edad8799e26",
+      "path": "dockerized_labs/insufficient_logging_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 15,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "7ffa9660cc7c9bf5f66e",
+      "path": "dockerized_labs/insufficient_logging_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 96,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "d5dcccfaecadc873a5c0",
+      "path": "dockerized_labs/insufficient_logging_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 96,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "a5c78de68f833799c938",
+      "path": "dockerized_labs/open_source_library_attack_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 5,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "46668612002019ab87ac",
+      "path": "dockerized_labs/open_source_library_attack_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 259,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "26f7cfaae2770a6d7a45",
+      "path": "dockerized_labs/open_source_library_attack_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 259,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "d2a90199274deba6d16a",
+      "path": "dockerized_labs/package_injection_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 7,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "1981494f7117d364e53d",
+      "path": "dockerized_labs/package_injection_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 12,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "2d0e1395a4869638aba0",
+      "path": "dockerized_labs/package_injection_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 260,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "36c7966db9e1e87f3d3b",
+      "path": "dockerized_labs/package_injection_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 260,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "d675892190659a08e9d8",
+      "path": "dockerized_labs/sde/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 6,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "52e38338c3515b54b2a5",
+      "path": "dockerized_labs/sde/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 13,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "233824209b131ca63be5",
+      "path": "dockerized_labs/sde/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 49,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "1384afa295314cf7f796",
+      "path": "dockerized_labs/sde/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 49,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "1861705ee67f6e3bae56",
+      "path": "dockerized_labs/sec_misconfig/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 14,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "6b40ebe39398ccc2850f",
+      "path": "dockerized_labs/sec_misconfig/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 34,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "20120cb43a1a56780ca6",
+      "path": "dockerized_labs/sec_misconfig/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 59,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "ac35d9210a356f49db6c",
+      "path": "dockerized_labs/sec_misconfig/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 63,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "3665c8f17f22725d0145",
+      "path": "dockerized_labs/sec_misconfig/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 77,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "78a9112d07962f25bc7d",
+      "path": "dockerized_labs/sec_misconfig/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 98,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "f606ea545c7feb4472f0",
+      "path": "dockerized_labs/sec_misconfig/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 135,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "d37ad127e831936e60c2",
+      "path": "dockerized_labs/sec_misconfig/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 135,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "295368dba2ebfb31d32b",
+      "path": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py",
+      "cwe": "CWE-330",
+      "title": "Standard pseudo-random generators are not suitable for security/cryptographic purposes",
+      "line": 50,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "c427031ab654a695df2a",
+      "path": "dockerized_labs/sensitive_data_exposure/sensitive_data_lab/settings.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 8,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "75995f4474d1e40b8dc5",
+      "path": "dockerized_labs/sensitive_data_exposure/templates/profile.html",
+      "cwe": "CWE-79",
+      "title": "Template variable inserted without escaping",
+      "line": 218,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "ba3375bd16d2aa6fde38",
+      "path": "dockerized_labs/sensitive_data_exposure/templates/profile.html",
+      "cwe": "CWE-79",
+      "title": "Template variable inserted without escaping",
+      "line": 222,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "b458e018d8a58627de3e",
+      "path": "dockerized_labs/software_integrity_lab/app.py",
+      "cwe": "CWE-502",
+      "title": "Consider possible security implications associated with pickle module",
+      "line": 3,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "10b95fa0496d2e42e2dd",
+      "path": "dockerized_labs/software_integrity_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 9,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "e5a0a13881c678f3b1f6",
+      "path": "dockerized_labs/software_integrity_lab/app.py",
+      "cwe": "CWE-502",
+      "title": "Unsafe pickle deserialisation",
+      "line": 44,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "ff907e4209a95e4a22cc",
+      "path": "dockerized_labs/software_integrity_lab/app.py",
+      "cwe": "CWE-22",
+      "title": "File read reached by entry-point argument",
+      "line": 70,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "3b36b11fac53345b7782",
+      "path": "dockerized_labs/software_integrity_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 90,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "b8db2de28efacf7c67a4",
+      "path": "dockerized_labs/software_integrity_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 90,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "add57c5479630fa90efe",
+      "path": "dockerized_labs/software_integrity_lab/templates/lab2.html",
+      "cwe": "CWE-79",
+      "title": "Template variable inserted without escaping",
+      "line": 43,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "4fc424850755fa74cf14",
+      "path": "dockerized_labs/sql_injection_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 7,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "d867461906ee05a702b3",
+      "path": "dockerized_labs/sql_injection_lab/app.py",
+      "cwe": "CWE-400",
+      "title": "Resource not released when an error occurs",
+      "line": 13,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "379bae8cb4928fd4608e",
+      "path": "dockerized_labs/sql_injection_lab/app.py",
+      "cwe": "CWE-89",
+      "title": "hardcoded sql expressions",
+      "line": 51,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "d5421d0c809788d76783",
+      "path": "dockerized_labs/sql_injection_lab/app.py",
+      "cwe": "CWE-89",
+      "title": "SQL injection (taint)",
+      "line": 57,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "2fd41f63a901648c7595",
+      "path": "dockerized_labs/sql_injection_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 78,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "9065caf2a92a4eb9d78d",
+      "path": "dockerized_labs/sql_injection_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 78,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "740dc8489aa6a346d65d",
+      "path": "dockerized_labs/ssrf_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 6,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "89302e1d56533a3f7172",
+      "path": "dockerized_labs/ssrf_lab/app.py",
+      "cwe": "CWE-22",
+      "title": "Path traversal (taint)",
+      "line": 22,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "3d394c0ee4c82bceb0e8",
+      "path": "dockerized_labs/ssrf_lab/app.py",
+      "cwe": "CWE-400",
+      "title": "request without timeout",
+      "line": 37,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "a43d20850957a449595f",
+      "path": "dockerized_labs/ssrf_lab/app.py",
+      "cwe": "CWE-918",
+      "title": "Server-side request forgery (taint)",
+      "line": 37,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "5b18c71ee0e237d209ea",
+      "path": "dockerized_labs/ssrf_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 65,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "018c41d65cc6d5c2fa43",
+      "path": "dockerized_labs/ssrf_lab/templates/lab2.html",
+      "cwe": "CWE-79",
+      "title": "Template variable inserted without escaping",
+      "line": 26,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "10f90daa741415ceb063",
+      "path": "dockerized_labs/template_injection_lab/app.py",
+      "cwe": "CWE-79",
+      "title": "HTML assembled from variables without escaping",
+      "line": 27,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "280252febfb0beddbd43",
+      "path": "dockerized_labs/template_injection_lab/app.py",
+      "cwe": "CWE-601",
+      "title": "Open redirect (taint)",
+      "line": 102,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "75c64cdb6164969dd747",
+      "path": "dockerized_labs/template_injection_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 123,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "212a810fc1524fe87325",
+      "path": "dockerized_labs/template_injection_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 123,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "303d462ceaf05edb1259",
+      "path": "dockerized_labs/xss_lab/app.py",
+      "cwe": "CWE-601",
+      "title": "Open redirect (taint)",
+      "line": 84,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "9c179b004c212e5f8fd5",
+      "path": "dockerized_labs/xss_lab/app.py",
+      "cwe": "CWE-79",
+      "title": "Response body or header from data",
+      "line": 84,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "400a1751881d0b3d668f",
+      "path": "dockerized_labs/xss_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 94,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "21419a740946b7471c3c",
+      "path": "dockerized_labs/xss_lab/templates/lab1.html",
+      "cwe": "CWE-79",
+      "title": "Template variable inserted without escaping",
+      "line": 30,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "27fb9fbf65b948b85fbc",
+      "path": "dockerized_labs/xss_lab/templates/lab1.html",
+      "cwe": "CWE-79",
+      "title": "Template variable inserted without escaping",
+      "line": 55,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "4cff4ae7bf67aa0a7fd7",
+      "path": "dockerized_labs/xss_lab/templates/lab2.html",
+      "cwe": "CWE-79",
+      "title": "Template variable inserted without escaping",
+      "line": 24,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "61bf959076301f4466cd",
+      "path": "dockerized_labs/xss_lab/templates/lab3.html",
+      "cwe": "CWE-79",
+      "title": "Template variable inserted without escaping",
+      "line": 28,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "dec8ddf4a3e7b541e865",
+      "path": "dockerized_labs/xxe_lab/app.py",
+      "cwe": "CWE-20",
+      "title": "Using START_ELEMENT to parse untrusted XML data is known to be vulnerable to XML attacks",
+      "line": 5,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "39eeb428fc7ff69bcecb",
+      "path": "dockerized_labs/xxe_lab/app.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 8,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "05d282b1cd7397157038",
+      "path": "dockerized_labs/xxe_lab/app.py",
+      "cwe": "CWE-611",
+      "title": "Using xml",
+      "line": 57,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "0a8d430253a054fc022b",
+      "path": "dockerized_labs/xxe_lab/app.py",
+      "cwe": "CWE-611",
+      "title": "Using xml",
+      "line": 61,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "a6f283d700954f2b87ea",
+      "path": "dockerized_labs/xxe_lab/app.py",
+      "cwe": "CWE-489",
+      "title": "flask debug true",
+      "line": 95,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "26e5b50d4810f73422ac",
+      "path": "dockerized_labs/xxe_lab/app.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 95,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "ff3b18940f57e25fcbec",
+      "path": "introduction/tests.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password funcarg",
+      "line": 15,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "6f9524fcce54406de6e9",
+      "path": "introduction/tests.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password funcarg",
+      "line": 74,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "e606eab4599410bc73cd",
+      "path": "introduction/views.py",
+      "cwe": "CWE-601",
+      "title": "Absolute URL built from the Host or X-Forwarded-Host header",
+      "line": 82,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "2695f8c2411c5570651d",
+      "path": "introduction/views.py",
+      "cwe": "CWE-352",
+      "title": "Route without the authentication its neighbours have",
+      "line": 156,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "06afe3b62c45789778e2",
+      "path": "introduction/views.py",
+      "cwe": "CWE-330",
+      "title": "Standard pseudo-random generators are not suitable for security/cryptographic purposes",
+      "line": 241,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "88d7891460d0f354e019",
+      "path": "introduction/views.py",
+      "cwe": "CWE-352",
+      "title": "Route without the authentication its neighbours have",
+      "line": 259,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "32489652cc233a476ec3",
+      "path": "introduction/views.py",
+      "cwe": "CWE-352",
+      "title": "Route without the authentication its neighbours have",
+      "line": 270,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "6068c9663a0538357a31",
+      "path": "pygoat/settings.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 23,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "f22c3afcc8b870d599fb",
+      "path": "pygoat/settings.py",
+      "cwe": "CWE-605",
+      "title": "hardcoded bind all interfaces",
+      "line": 30,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "aa13c1befa1aad59e566",
+      "path": "pygoat/settings.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password string",
+      "line": 179,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "ee48557e41b55c85b9fd",
+      "path": "scoring/tests.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password funcarg",
+      "line": 77,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "59f9a2b5af87279c25a8",
+      "path": "scoring/tests.py",
+      "cwe": "CWE-259",
+      "title": "hardcoded password funcarg",
+      "line": 160,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "8326619683a50a911e0c",
+      "path": "uninstaller.py",
+      "cwe": "CWE-78",
+      "title": "Consider possible security implications associated with the subprocess module",
+      "line": 5,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "d4c1754634494aedf05d",
+      "path": "uninstaller.py",
+      "cwe": "CWE-88",
+      "title": "subprocess without shell equals true",
+      "line": 46,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "2842724c09ec92e50fd1",
+      "path": "uninstaller.py",
+      "cwe": "CWE-88",
+      "title": "subprocess without shell equals true",
+      "line": 51,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    },
+    {
+      "key": "aa1fa89df971bb22e860",
+      "path": "uninstaller.py",
+      "cwe": "CWE-88",
+      "title": "subprocess without shell equals true",
+      "line": 73,
+      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+    }
+  ]
+}
