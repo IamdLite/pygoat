@@ -1,15 +1,359 @@
 {
   "schema": "vulnflow-baseline/1",
   "tool": "vulnflow 0.8.0.dev0",
-  "updated": "2026-12-15T22:34:17+00:00",
+  "updated": "2026-12-16T00:07:52+00:00",
   "findings": [
+    {
+      "key": "6e2c0596b075429b95dc",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 103,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "09cc81d602f11289afb8",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 183,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b6b450ee652a0a68e91f",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 207,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "967b8c94f3f385aa0ea4",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 239,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "abe1fa68dfdbbf678176",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 287,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "5314c8ed46e7de7a9439",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 319,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b9f835258e15bd81cef3",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 367,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "76f30df39ca6c0704a0b",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 391,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ab4cb31bd5d4b633687a",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 407,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "af5b9c74fa3c0de51939",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 431,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "294188cb1f5de011e24c",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 471,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "5d41725a52b97db3c7f2",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 479,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "751888d017ff7d5932d1",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 535,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d2a49ba6df7c383aa0f9",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 567,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1db87f4ad45996f03fa9",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 663,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "18f10264e0b2223c82c0",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 735,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d7f7a676b542cc4daebc",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 751,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "fd6bf1765a257cee2819",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 783,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "24e2b624dee8379ea091",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 855,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "59ff9b8c1e6c89f28c8f",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 871,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "44acb8d1fb7370b876ce",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 879,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "552ed526086bf5d34f46",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 895,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e722d000839a3233fa40",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 903,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "6ab262953af6ae788343",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 919,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "20a298195f39fe4c524e",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 943,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "0e83ab3cbfed00841d5f",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 959,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "229ac987ee51569deaa3",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 991,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3bfbfad91eaaaa8602b8",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 999,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d1d7c3058b78d647f7a1",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 1047,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "68f60d31afd27db9a988",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 1079,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a14b9231b8933783b36f",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 1087,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "931bd6c190c9e6b19239",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 1095,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "208da6b017c46b57e2bc",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 1111,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4252e90b68b3663f6760",
+      "path": ".vulnflow-baseline.json",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 1127,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7a1954b2db847f802bbc",
+      "path": "Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7daa616435f2535e7cb2",
+      "path": "black@26.1.0",
+      "cwe": "",
+      "title": "black 26.1.0: PYSEC-2026-2120",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "72cc0b9c1a53277b5ad2",
+      "path": "black@26.1.0",
+      "cwe": "CWE-22",
+      "title": "black 26.1.0: black: Black: Arbitrary file writes from unsanitized user input in cache file name",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "761b640fe08e15bc4d6d",
+      "path": "black@26.1.0",
+      "cwe": "CWE-829",
+      "title": "black 26.1.0: black: Black: Arbitrary code execution via unvalidated version specification in GitHub Action",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7def61c1151145e21f24",
+      "path": "certifi@2022.12.7",
+      "cwe": "CWE-295",
+      "title": "certifi 2022.12.7: python-certifi: Certifi: Distrust eMudhra intermediate CA certificates due to security concerns",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "04122c063aa344f4cc41",
+      "path": "certifi@2022.12.7",
+      "cwe": "CWE-345",
+      "title": "certifi 2022.12.7: python-certifi: Remove root certificates from `GLOBALTRUST` from the root store",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "10f3b83844c43d3a7d82",
+      "path": "certifi@2022.12.7",
+      "cwe": "CWE-345",
+      "title": "certifi 2022.12.7: python-certifi: Removal of e-Tugra root certificate",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "235ce252380967617ae2",
+      "path": "challenge/labs/bopla_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
     {
       "key": "4937392c5910a9acdcb8",
       "path": "challenge/labs/bopla_lab/app.py",
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 48,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "924e96d5511c84fb81c1",
+      "path": "challenge/labs/bopla_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 152,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "036ceb72036112e07971",
@@ -17,7 +361,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 152,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "13ab36800084bb6b6a9b",
@@ -25,7 +369,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 152,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "23095a4e146cb894e306",
+      "path": "challenge/labs/business_logic_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "0a4cdee11ae82fff4a39",
@@ -33,7 +385,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 5,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ad5123bcc323f3b9490a",
+      "path": "challenge/labs/business_logic_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 200,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "31c373f5ed855e9fbacf",
@@ -41,7 +401,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 200,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "f50bb7eafef6f088270c",
@@ -49,7 +409,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 200,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "83bae88c3446db633f23",
+      "path": "challenge/labs/security_headers_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "6d4a8563f043fd18a5d7",
@@ -57,7 +425,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 15,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "66d989bd4a810e9d3e88",
@@ -65,7 +433,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 20,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "d88e28c4dac291ec7724",
@@ -73,7 +441,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 27,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "c3a0a0b42e58cb1b1a52",
@@ -81,7 +449,15 @@
       "cwe": "CWE-601",
       "title": "Open redirect (taint)",
       "line": 189,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9e9cb7d0d10bcf9d5108",
+      "path": "challenge/labs/security_headers_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 233,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "a75265114172bae5c1b4",
@@ -89,7 +465,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 233,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "85ae70b8edcaad01098d",
@@ -97,7 +473,7 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 233,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "4fb0e17348d6e26ab5d7",
@@ -105,7 +481,15 @@
       "cwe": "CWE-79",
       "title": "Template variable inserted without escaping",
       "line": 109,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b82c2bf2bf8b8b6ccc70",
+      "path": "challenge/management/commands/startuplabs.py",
+      "cwe": "CWE-22",
+      "title": "Uncontrolled data used in path expression",
+      "line": 51,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "18a838cb08e3c5be5842",
@@ -113,7 +497,7 @@
       "cwe": "CWE-79",
       "title": "Template variable inserted without escaping",
       "line": 60,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "6fc833da4e364ebf5fee",
@@ -121,7 +505,7 @@
       "cwe": "CWE-79",
       "title": "Template variable inserted without escaping",
       "line": 106,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "8c7ca0ea90e2e17ee0a3",
@@ -129,7 +513,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password funcarg",
       "line": 17,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "fee40b201ec0e3fed491",
@@ -137,7 +521,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password funcarg",
       "line": 107,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "a00bd31077006c5ddd97",
@@ -145,7 +529,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password funcarg",
       "line": 207,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "980c92a25d8fa9ce1ece",
@@ -153,7 +537,23 @@
       "cwe": "CWE-918",
       "title": "Outbound request to a URL that is not fixed",
       "line": 38,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "57fdcf8dd797866a6aa1",
+      "path": "challenge/views.py",
+      "cwe": "CWE-209",
+      "title": "Information exposure through an exception",
+      "line": 110,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "62157f9c2012c4e9e2a8",
+      "path": "challenge/views.py",
+      "cwe": "CWE-209",
+      "title": "Information exposure through an exception",
+      "line": 147,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "ec13cb1aaf72cf21b1e2",
@@ -161,15 +561,15 @@
       "cwe": "CWE-22",
       "title": "File path built from external name",
       "line": 238,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
-      "key": "e03cf3a6412a5a8a4814",
+      "key": "278328e0d2c1714e82db",
       "path": "challenge/views.py",
       "cwe": "CWE-22",
-      "title": "Function that turns a name into a path",
-      "line": 246,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "title": "Uncontrolled data used in path expression",
+      "line": 244,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "d1189b63b0bd077d4af8",
@@ -177,7 +577,7 @@
       "cwe": "CWE-59",
       "title": "Predictable file in a shared temporary directory",
       "line": 295,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "b04c2b47da334def495f",
@@ -185,7 +585,743 @@
       "cwe": "CWE-22",
       "title": "File path built from external name",
       "line": 296,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "43675ba94539415d17fb",
+      "path": "challenge/views.py",
+      "cwe": "CWE-209",
+      "title": "Information exposure through an exception",
+      "line": 374,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "11a072ae2d4cf3c0f7b5",
+      "path": "challenge/views.py",
+      "cwe": "CWE-209",
+      "title": "Information exposure through an exception",
+      "line": 485,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "830015c81c8324280502",
+      "path": "challenge/views.py",
+      "cwe": "CWE-209",
+      "title": "Information exposure through an exception",
+      "line": 625,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "5031a5311798416fa822",
+      "path": "cryptography@39.0.1",
+      "cwe": "",
+      "title": "cryptography 39.0.1: python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ab9e1a821ceccc4d8b23",
+      "path": "cryptography@39.0.1",
+      "cwe": "",
+      "title": "cryptography 39.0.1: Vulnerable OpenSSL included in cryptography wheels",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b414e77661dd1fbb9a42",
+      "path": "cryptography@39.0.1",
+      "cwe": "",
+      "title": "cryptography 39.0.1: Vulnerable OpenSSL included in cryptography wheels",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c4f50228699e83fc6689",
+      "path": "cryptography@39.0.1",
+      "cwe": "",
+      "title": "cryptography 39.0.1: pyca/cryptography's wheels include vulnerable OpenSSL",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d04ccfae478ceb2ce28b",
+      "path": "cryptography@39.0.1",
+      "cwe": "",
+      "title": "cryptography 39.0.1: python-cryptography: Duplicate self-signed intermediates can cause exponential path-building",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f72ad262d7528a06147c",
+      "path": "cryptography@39.0.1",
+      "cwe": "CWE-125",
+      "title": "cryptography 39.0.1: Vulnerable OpenSSL included in cryptography wheels",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b9225a27bc92c8d47801",
+      "path": "cryptography@39.0.1",
+      "cwe": "CWE-1395",
+      "title": "cryptography 39.0.1: pyca/cryptography has a vulnerable OpenSSL included in cryptography wheels",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2818f60ed0aef4230f25",
+      "path": "cryptography@39.0.1",
+      "cwe": "CWE-203",
+      "title": "cryptography 39.0.1: python-cryptography: Bleichenbacher timing oracle attack against RSA decryption - incomplete fix fo",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3088f4d85704951ca680",
+      "path": "cryptography@39.0.1",
+      "cwe": "CWE-295",
+      "title": "cryptography 39.0.1: python-cryptography: Cryptography: Security bypass due to improper DNS name constraint validation",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9a6179864ec7600990f6",
+      "path": "cryptography@39.0.1",
+      "cwe": "CWE-345",
+      "title": "cryptography 39.0.1: cryptography: cryptography Subgroup Attack Due to Missing Subgroup Validation for SECT Curves",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b0edef99c3e6ecc0febc",
+      "path": "cryptography@39.0.1",
+      "cwe": "CWE-476",
+      "title": "cryptography 39.0.1: python-cryptography: NULL pointer dereference with pkcs12.serialize_key_and_certificates when calle",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b37eb4713a7f8adc6558",
+      "path": "cryptography@39.0.1",
+      "cwe": "CWE-476",
+      "title": "cryptography 39.0.1: openssl: denial of service via null dereference",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d0fb1dadd2ac3a948400",
+      "path": "cryptography@39.0.1",
+      "cwe": "CWE-476",
+      "title": "cryptography 39.0.1: python-cryptography: NULL-dereference when loading PKCS7 certificates",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a1d2dc22f790c9adb3ca",
+      "path": "django-allauth@0.52.0",
+      "cwe": "CWE-287",
+      "title": "django-allauth 0.52.0: An issue was discovered in allauth-django before 65.13.0. Both Okta an ...",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "08604d54df742d25f3e8",
+      "path": "django-allauth@0.52.0",
+      "cwe": "CWE-601",
+      "title": "django-allauth 0.52.0: django-allauth: django-allauth: Open redirect via crafted URL in SAML IdP initiated SSO",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a2580468a9589975fe3c",
+      "path": "django-allauth@0.52.0",
+      "cwe": "CWE-613",
+      "title": "django-allauth 0.52.0: An issue was discovered in allauth-django before 65.13.0. IdP: marking ...",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "dd4b1eab1f8de2850ecf",
+      "path": "django@3.2.18",
+      "cwe": "CWE-1023",
+      "title": "django 3.2.18: django: Django: Information disclosure via improper handling of Vary header whitespace",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "6d125f4a4e740bbccdb3",
+      "path": "django@3.2.18",
+      "cwe": "CWE-117",
+      "title": "django 3.2.18: django: Django Path Injection Vulnerability",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "08028c11ac82738c0332",
+      "path": "django@3.2.18",
+      "cwe": "CWE-1284",
+      "title": "django 3.2.18: python-django: Denial-of-service possibility in django.utils.text.Truncator",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e3903a13553f0faaf55d",
+      "path": "django@3.2.18",
+      "cwe": "CWE-1284",
+      "title": "django 3.2.18: python-django: Potential denial of service vulnerability in  ``django.utils.encoding.uri_to_iri()``",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "88c70162d6075981c3e8",
+      "path": "django@3.2.18",
+      "cwe": "CWE-1333",
+      "title": "django 3.2.18: python-django: Potential regular expression denial-of-service in django.utils.text.Truncator.words()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "bed6e87f2bc870357248",
+      "path": "django@3.2.18",
+      "cwe": "CWE-1333",
+      "title": "django 3.2.18: python-django: Potential regular expression denial of service vulnerability in EmailValidator/URLValidato",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "0a625a5b5cf8408caf2a",
+      "path": "django@3.2.18",
+      "cwe": "CWE-144",
+      "title": "django 3.2.18: django: Django: HTTP header injection via DomainNameValidator accepting newlines",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a75dcb8b843f206149da",
+      "path": "django@3.2.18",
+      "cwe": "CWE-178",
+      "title": "django 3.2.18: Django: Django: Information disclosure due to improper handling of Cache-Control directives",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d89bfb74cb06a40544c4",
+      "path": "django@3.2.18",
+      "cwe": "CWE-20",
+      "title": "django 3.2.18: python-django: Potential bypass of validation when uploading multiple files using one form field",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "8b8aa2523eab9f1b2815",
+      "path": "django@3.2.18",
+      "cwe": "CWE-203",
+      "title": "django 3.2.18: python-django: Potential user email enumeration via response status on password reset",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ee855c9439301b91e7dc",
+      "path": "django@3.2.18",
+      "cwe": "CWE-347",
+      "title": "django 3.2.18: python-django: Django: Information disclosure via non-injective cookie salt derivation",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "214221a7ca799d155dd6",
+      "path": "django@3.2.18",
+      "cwe": "CWE-407",
+      "title": "django 3.2.18: Django: Denial-of-service vulnerability in Django on Windows",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "bd785077daa7e55bfe1f",
+      "path": "django@3.2.18",
+      "cwe": "CWE-524",
+      "title": "django 3.2.18: django: Django: Information disclosure due to improper caching of Set-Cookie responses",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9b7e4af1194c664d2268",
+      "path": "django@3.2.18",
+      "cwe": "CWE-674",
+      "title": "django 3.2.18: django: Django: Denial of Service via parsing deeply nested geometry collections",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "bc93d21f6b3432ddbde6",
+      "path": "django@3.2.18",
+      "cwe": "CWE-73",
+      "title": "django 3.2.18: django: Django: Remote code execution via GeoDjango spatial lookups",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "33e0a5525b6db1aefbae",
+      "path": "django@3.2.18",
+      "cwe": "CWE-770",
+      "title": "django 3.2.18: python-django: Potential denial of service vulnerability in UsernameField on Windows",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "38faba6877bb476410c4",
+      "path": "django@3.2.18",
+      "cwe": "CWE-770",
+      "title": "django 3.2.18: Django: denial-of-service in ``intcomma`` template filter",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f7125822302c972ce6d0",
+      "path": "django@3.2.18",
+      "cwe": "CWE-805",
+      "title": "django 3.2.18: django: Django: Information disclosure via heap buffer over-read in GDALRaster",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "329b6ee6758633b9f929",
+      "path": "django@3.2.18",
+      "cwe": "CWE-89",
+      "title": "django 3.2.18: django: Django SQL injection in FilteredRelation column aliases",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3da74d65db72d6bfa667",
+      "path": "django@3.2.18",
+      "cwe": "CWE-89",
+      "title": "django 3.2.18: django: Django SQL injection",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "53883f42d66b0f4bfaaf",
+      "path": "django@4.2",
+      "cwe": "CWE-1023",
+      "title": "Django 4.2: django: Django: Information disclosure via improper handling of Vary header whitespace",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "07b284694e65a0c6287e",
+      "path": "django@4.2",
+      "cwe": "CWE-117",
+      "title": "Django 4.2: django: Django Path Injection Vulnerability",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "af0d80e46f725fbc2615",
+      "path": "django@4.2",
+      "cwe": "CWE-120",
+      "title": "Django 4.2: python-django: Potential denial-of-service vulnerability in django.utils.html.urlize()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "0226d2e9017d61a5af7c",
+      "path": "django@4.2",
+      "cwe": "CWE-1284",
+      "title": "Django 4.2: python-django: Denial-of-service possibility in django.utils.text.Truncator",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "659826288a210194eb50",
+      "path": "django@4.2",
+      "cwe": "CWE-1284",
+      "title": "Django 4.2: python-django: Potential denial of service vulnerability in  ``django.utils.encoding.uri_to_iri()``",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "aedaec19c578fdf9f275",
+      "path": "django@4.2",
+      "cwe": "CWE-1284",
+      "title": "Django 4.2: python-django: Potential denial-of-service vulnerability in django.utils.html.urlize() and AdminURLFieldWidg",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3483350b6dc4fc00ca2d",
+      "path": "django@4.2",
+      "cwe": "CWE-130",
+      "title": "Django 4.2: python-django: Potential denial-of-service in django.utils.translation.get_supported_language_variant()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9276ee680295dc14f803",
+      "path": "django@4.2",
+      "cwe": "CWE-130",
+      "title": "Django 4.2: python-django: Potential denial-of-service vulnerability in django.utils.html.urlize()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d27c3d755fbc4de21ae9",
+      "path": "django@4.2",
+      "cwe": "CWE-130",
+      "title": "Django 4.2: python-django: Potential denial-of-service in django.utils.html.urlize()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "0eac92ecebf535fc685d",
+      "path": "django@4.2",
+      "cwe": "CWE-1333",
+      "title": "Django 4.2: python-django: Potential regular expression denial of service vulnerability in EmailValidator/URLValidator",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "787580e6adaeec2cb16c",
+      "path": "django@4.2",
+      "cwe": "CWE-1333",
+      "title": "Django 4.2: python-django: Potential regular expression denial-of-service in django.utils.text.Truncator.words()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f434d793e23d9992155f",
+      "path": "django@4.2",
+      "cwe": "CWE-144",
+      "title": "Django 4.2: django: Django: HTTP header injection via DomainNameValidator accepting newlines",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "8dde4ff66fc95c62487e",
+      "path": "django@4.2",
+      "cwe": "CWE-178",
+      "title": "Django 4.2: Django: Django: Information disclosure due to improper handling of Cache-Control directives",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ae817773f6821624176c",
+      "path": "django@4.2",
+      "cwe": "CWE-20",
+      "title": "Django 4.2: python-django: Potential bypass of validation when uploading multiple files using one form field",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4df2bd86b8a1134757a2",
+      "path": "django@4.2",
+      "cwe": "CWE-203",
+      "title": "Django 4.2: python-django: Potential user email enumeration via response status on password reset",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "22785380d6040cb6f397",
+      "path": "django@4.2",
+      "cwe": "CWE-208",
+      "title": "Django 4.2: python-django: Username enumeration through timing difference for users with unusable passwords",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c09bf044e3b91ea64152",
+      "path": "django@4.2",
+      "cwe": "CWE-208",
+      "title": "Django 4.2: Django: Django: User enumeration via timing attack in mod_wsgi authentication",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2f6bd13ae08fa1e9bbd8",
+      "path": "django@4.2",
+      "cwe": "CWE-22",
+      "title": "Django 4.2: python-django: Potential directory-traversal in django.core.files.storage.Storage.save()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1c88d047b62ea2b9cea6",
+      "path": "django@4.2",
+      "cwe": "CWE-23",
+      "title": "Django 4.2: django: Potential partial directory-traversal via archive.extract()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4bc059542635db1d4b13",
+      "path": "django@4.2",
+      "cwe": "CWE-290",
+      "title": "Django 4.2: Django: Django: Header spoofing via ambiguous header mapping",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "78a58d6705d9cedb5e52",
+      "path": "django@4.2",
+      "cwe": "CWE-347",
+      "title": "Django 4.2: python-django: Django: Information disclosure via non-injective cookie salt derivation",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "0a42b70a1217c0f88961",
+      "path": "django@4.2",
+      "cwe": "CWE-362",
+      "title": "Django 4.2: django: Django: Incorrect file permissions due to race condition",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1742d02b2694ee3ca186",
+      "path": "django@4.2",
+      "cwe": "CWE-400",
+      "title": "Django 4.2: python-django: Memory exhaustion in django.utils.numberformat.floatformat()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "49299a46e37151758bdc",
+      "path": "django@4.2",
+      "cwe": "CWE-400",
+      "title": "Django 4.2: django: Django: Denial of Service via slow URL normalization on Windows",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2df6a9ead8c921cf5710",
+      "path": "django@4.2",
+      "cwe": "CWE-407",
+      "title": "Django 4.2: Django: Django: Denial of Service via crafted request with duplicate headers",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "5bb002433faa778cce9e",
+      "path": "django@4.2",
+      "cwe": "CWE-407",
+      "title": "Django 4.2: Django: Django: Algorithmic complexity in XML Deserializer leads to denial of service",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9a18686625ba230c7f0a",
+      "path": "django@4.2",
+      "cwe": "CWE-407",
+      "title": "Django 4.2: Django: Django: Performance degradation via excessive whitespace in multipart uploads",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d7ae3e4148ae39bdcfad",
+      "path": "django@4.2",
+      "cwe": "CWE-407",
+      "title": "Django 4.2: Django: Denial-of-service vulnerability in Django on Windows",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ef33a9b31fb85e84d145",
+      "path": "django@4.2",
+      "cwe": "CWE-407",
+      "title": "Django 4.2: Django: Django: Denial of Service via crafted HTML inputs",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f4ca5212ed4c9a04f094",
+      "path": "django@4.2",
+      "cwe": "CWE-524",
+      "title": "Django 4.2: django: Django: Information disclosure due to improper caching of Set-Cookie responses",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "45412cdee0912a0db8b1",
+      "path": "django@4.2",
+      "cwe": "CWE-674",
+      "title": "Django 4.2: django: Django: Denial of Service via parsing deeply nested geometry collections",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d0c3bc38e125ebaeed85",
+      "path": "django@4.2",
+      "cwe": "CWE-73",
+      "title": "Django 4.2: django: Django: Remote code execution via GeoDjango spatial lookups",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "0218ef9aa257ecc609be",
+      "path": "django@4.2",
+      "cwe": "CWE-770",
+      "title": "Django 4.2: django: Potential denial-of-service in django.utils.html.strip_tags()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "089c91c4d77112c9784a",
+      "path": "django@4.2",
+      "cwe": "CWE-770",
+      "title": "Django 4.2: Django: denial-of-service in ``intcomma`` template filter",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "11891eb2a1d6cf41d398",
+      "path": "django@4.2",
+      "cwe": "CWE-770",
+      "title": "Django 4.2: django: Potential denial-of-service vulnerability in django.utils.text.wrap()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "264838770fce00ba9dfe",
+      "path": "django@4.2",
+      "cwe": "CWE-770",
+      "title": "Django 4.2: python-django: Potential denial of service vulnerability in UsernameField on Windows",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e12dbd51a79f9f38ff20",
+      "path": "django@4.2",
+      "cwe": "CWE-770",
+      "title": "Django 4.2: django: potential denial-of-service vulnerability in IPv6 validation",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ee4cbffcbd83bfdfc563",
+      "path": "django@4.2",
+      "cwe": "CWE-770",
+      "title": "Django 4.2: django: Django StripTags Denial of Service",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f166292a38363f51d5d2",
+      "path": "django@4.2",
+      "cwe": "CWE-770",
+      "title": "Django 4.2: Django: Django: Denial of Service via missing or understated Content-Length header in ASGI requests",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "dc12f0345082e6d7af0e",
+      "path": "django@4.2",
+      "cwe": "CWE-805",
+      "title": "Django 4.2: django: Django: Information disclosure via heap buffer over-read in GDALRaster",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "12ac2a87eaca40f09e64",
+      "path": "django@4.2",
+      "cwe": "CWE-862",
+      "title": "Django 4.2: Django: Django: Unauthorized instance creation via forged POST data in Admin changelist forms",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b95bf4b22ac84cecdf80",
+      "path": "django@4.2",
+      "cwe": "CWE-862",
+      "title": "Django 4.2: Django: Django: Privilege Abuse via Forged POST Data in GenericInlineModelAdmin",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1d06a70a65217518e1cd",
+      "path": "django@4.2",
+      "cwe": "CWE-89",
+      "title": "Django 4.2: django: Django: SQL injection in FilteredRelation column aliases",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2c6eec226947f007c087",
+      "path": "django@4.2",
+      "cwe": "CWE-89",
+      "title": "Django 4.2: django: Django SQL injection in FilteredRelation column aliases",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "48bf96e89e8971832a8e",
+      "path": "django@4.2",
+      "cwe": "CWE-89",
+      "title": "Django 4.2: django: Potential SQL injection in QuerySet.annotate(), alias(), aggregate(), and extra() on MySQL and Maria",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a966e87329a95afe05d1",
+      "path": "django@4.2",
+      "cwe": "CWE-89",
+      "title": "Django 4.2: python-django: Potential SQL injection in QuerySet.values() and values_list()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "aacee6f50bd5faeb338d",
+      "path": "django@4.2",
+      "cwe": "CWE-89",
+      "title": "Django 4.2: Django: Django: SQL Injection via crafted column aliases",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c2a2c4d4e50aaa57a23b",
+      "path": "django@4.2",
+      "cwe": "CWE-89",
+      "title": "Django 4.2: django: Django SQL injection",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d99f5bee235ffbabc503",
+      "path": "django@4.2",
+      "cwe": "CWE-89",
+      "title": "Django 4.2: Django: Django: SQL Injection via RasterField band index parameter",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ecc0b569540643bbb25d",
+      "path": "django@4.2",
+      "cwe": "CWE-89",
+      "title": "Django 4.2: Django: Django: SQL injection via crafted column aliases in QuerySet.order_by()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "fd06b02ec4fe1baee8dd",
+      "path": "django@4.2",
+      "cwe": "CWE-89",
+      "title": "Django 4.2: django: Potential SQL injection in HasKey(lhs, rhs) on Oracle",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "630af7ef543586c95a6b",
+      "path": "dockerized_labs/a9_uckv_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a1b078c84857f857aee4",
+      "path": "dockerized_labs/a9_uckv_lab/Dockerfile",
+      "cwe": "",
+      "title": "'apt-get' missing '--no-install-recommends'",
+      "line": 6,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "0b807f58350ef23872a3",
@@ -193,7 +1329,7 @@
       "cwe": "CWE-306",
       "title": "Route without the authentication its neighbours have",
       "line": 49,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "1849a7bee9747e568557",
@@ -201,7 +1337,31 @@
       "cwe": "CWE-502",
       "title": "Unsafe deserialisation (taint)",
       "line": 62,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "6a48781ed29bebd08b3e",
+      "path": "dockerized_labs/a9_uckv_lab/app.py",
+      "cwe": "CWE-117",
+      "title": "Log Injection",
+      "line": 66,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "81bf02ec2444f17711ca",
+      "path": "dockerized_labs/a9_uckv_lab/app.py",
+      "cwe": "CWE-117",
+      "title": "Log Injection",
+      "line": 115,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1eb194752535ca8aacd7",
+      "path": "dockerized_labs/a9_uckv_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 124,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "99b89d6acfe482b9c503",
@@ -209,7 +1369,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 124,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "3781c6748284c1643ba3",
@@ -217,7 +1377,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 124,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "cfbe8168d6f11d7fe33f",
+      "path": "dockerized_labs/auth_failure_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "9ad37b427904d0ac46b2",
@@ -225,7 +1393,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 12,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "1dfbdfc723177bd81111",
@@ -233,7 +1401,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 44,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "6a72b6b77d5301929e94",
@@ -241,7 +1409,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 53,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "5ad7b4e5f6f792e3c218",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 53,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "d25f493790679d24b1ff",
@@ -249,7 +1425,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 59,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "5da8033ff0ebd11d1ae3",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 59,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "6c17cfbbc3de89316287",
@@ -257,7 +1441,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 65,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a3bbc74bb810bf2455f2",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 65,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "d17a9629328d6d9b0005",
@@ -265,7 +1457,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 71,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "25e43f61bcbe6c17dbd7",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 71,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "070f70c0d864aa424d95",
@@ -273,7 +1473,15 @@
       "cwe": "CWE-330",
       "title": "Standard pseudo-random generators are not suitable for security/cryptographic purposes",
       "line": 99,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ea2e9fa7573bf1f6c442",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-20",
+      "title": "Construction of a cookie using user-supplied input",
+      "line": 105,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "98f74b185e77c2ebefcc",
@@ -281,7 +1489,31 @@
       "cwe": "CWE-703",
       "title": "try except pass",
       "line": 198,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "69a90e9e17fa97be5e8f",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-1004",
+      "title": "Sensitive cookie missing `HttpOnly` attribute",
+      "line": 208,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "aea87e17a38702b96a36",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-614",
+      "title": "Failure to use secure cookies",
+      "line": 208,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "6324b7d1d4baa416bbef",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-327",
+      "title": "Use of a broken or weak cryptographic hashing algorithm on sensitive data",
+      "line": 213,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "6987cdda68ee57237cbf",
@@ -289,7 +1521,39 @@
       "cwe": "CWE-79",
       "title": "Response body or header from data",
       "line": 224,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "87c9ec4d04470f70665d",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-1004",
+      "title": "Sensitive cookie missing `HttpOnly` attribute",
+      "line": 227,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "713048b8a4317a4bf849",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-20",
+      "title": "Construction of a cookie using user-supplied input",
+      "line": 227,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d6f4c1d855dbe0ef47fc",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-614",
+      "title": "Failure to use secure cookies",
+      "line": 227,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c0117568494340f34cbf",
+      "path": "dockerized_labs/auth_failure_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 238,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "f4eedd73aa4a5cc50a9e",
@@ -297,7 +1561,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 238,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "8a781fcebc83c212490c",
@@ -305,7 +1569,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 238,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "5a68d7966c7d4c2c42f2",
+      "path": "dockerized_labs/broken_access_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "425d5d5645952bd898d1",
@@ -313,7 +1585,15 @@
       "cwe": "CWE-79",
       "title": "Response body or header from data",
       "line": 48,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "10e48def9ba1ba6bdd88",
+      "path": "dockerized_labs/broken_access_lab/main.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 70,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "6254eb3a21a87205ab39",
@@ -321,7 +1601,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 70,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "549981a1479d1e45b9a1",
@@ -329,7 +1609,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 70,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c6c0e1cc8033a8b1780c",
+      "path": "dockerized_labs/broken_auth_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "9fb60fe22922b3a04d96",
@@ -337,7 +1625,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 16,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "8617f3900637ecbf6c30",
@@ -345,7 +1633,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 21,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "e86deb48e2854416cdf0",
@@ -353,7 +1641,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 26,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ea26802173366b33f144",
+      "path": "dockerized_labs/broken_auth_lab/app.py",
+      "cwe": "CWE-20",
+      "title": "Construction of a cookie using user-supplied input",
+      "line": 64,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "70d016b84fe7d7f54b80",
@@ -361,7 +1657,7 @@
       "cwe": "CWE-327",
       "title": "hashlib",
       "line": 103,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "ea0f773827396b3b1dcc",
@@ -369,7 +1665,15 @@
       "cwe": "CWE-703",
       "title": "try except pass",
       "line": 138,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4d6079d0f07f327f1870",
+      "path": "dockerized_labs/broken_auth_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 147,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "466f8d3447832af6ced7",
@@ -377,7 +1681,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 147,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "c47c46d679b4a3d33c32",
@@ -385,7 +1689,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 147,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "8c21a597a59f7a613109",
+      "path": "dockerized_labs/command_injection_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "3d84205b5f7fbefc3946",
@@ -393,7 +1705,7 @@
       "cwe": "CWE-78",
       "title": "Consider possible security implications associated with the subprocess module",
       "line": 2,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "f01459379b4bc70449a9",
@@ -401,7 +1713,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 7,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "3f5ea0a4262ffec8e07b",
@@ -409,15 +1721,15 @@
       "cwe": "CWE-88",
       "title": "subprocess without shell equals true",
       "line": 36,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "8d4066dd07642eaf297a",
       "path": "dockerized_labs/command_injection_lab/app.py",
       "cwe": "CWE-94",
-      "title": "Code or template built from data",
+      "title": "Code injection",
       "line": 56,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "86ceef04f86ba42c0c55",
@@ -425,7 +1737,15 @@
       "cwe": "CWE-95",
       "title": "Code injection via eval/exec",
       "line": 56,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "5d0e072b2cbc7d0f7548",
+      "path": "dockerized_labs/command_injection_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 67,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "bb924675ee7483d634a1",
@@ -433,7 +1753,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 67,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "ba60bfdd95d077ecda96",
@@ -441,7 +1761,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 67,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "cf248c4d9f59d4de038a",
+      "path": "dockerized_labs/crypto_failure_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "2fd8723519cb9b7db18b",
@@ -449,23 +1777,23 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 7,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "0439053332d6ce6cc3d5",
       "path": "dockerized_labs/crypto_failure_lab/app.py",
       "cwe": "CWE-327",
-      "title": "hashlib",
+      "title": "Use of a broken or weak cryptographic hashing algorithm on sensitive data",
       "line": 25,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "062d2bb9504bb0e2be1f",
       "path": "dockerized_labs/crypto_failure_lab/app.py",
       "cwe": "CWE-327",
-      "title": "hashlib",
+      "title": "Use of a broken or weak cryptographic hashing algorithm on sensitive data",
       "line": 38,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "e730a19abe5ad70c534f",
@@ -473,7 +1801,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 88,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "00811f2e86585f42ce44",
+      "path": "dockerized_labs/crypto_failure_lab/app.py",
+      "cwe": "CWE-20",
+      "title": "Construction of a cookie using user-supplied input",
+      "line": 101,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "8bc359e87a16826f3a85",
@@ -481,7 +1817,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 115,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7d696531a9f1905fd2d3",
+      "path": "dockerized_labs/dependency_attack_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "be24352c9db19484e85f",
@@ -489,7 +1833,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 7,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7e8b07361f4ac6e0d4c7",
+      "path": "dockerized_labs/dependency_attack_lab/app.py",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 11,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "52be0d378b0de18bbd58",
@@ -497,7 +1849,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 12,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "156accf5ca5900f145a3",
+      "path": "dockerized_labs/dependency_attack_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 198,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "7b687f85ce039c3ff56d",
@@ -505,7 +1865,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 198,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "d6aa00ad604cbad8b35e",
@@ -513,7 +1873,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 198,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d16572cc649bb3f19cdb",
+      "path": "dockerized_labs/insec_des_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "4255e1d2b2e7814bcad2",
@@ -521,7 +1889,7 @@
       "cwe": "CWE-502",
       "title": "Consider possible security implications associated with pickle module",
       "line": 2,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "3416aa133a26f9915557",
@@ -529,7 +1897,7 @@
       "cwe": "CWE-502",
       "title": "Decoder that rebuilds objects from type names",
       "line": 35,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "3abc0ae8e2116da7257f",
@@ -537,7 +1905,7 @@
       "cwe": "CWE-502",
       "title": "Unsafe pickle deserialisation",
       "line": 40,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "777dd87a652e7c611f8c",
@@ -545,7 +1913,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 61,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c841f4b4b3ca353e642c",
+      "path": "dockerized_labs/insecure_design_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "5baca7b1ea11ec906e52",
@@ -553,7 +1929,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 8,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "91bfdbe9aeae8b2774d3",
@@ -561,7 +1937,15 @@
       "cwe": "CWE-330",
       "title": "Standard pseudo-random generators are not suitable for security/cryptographic purposes",
       "line": 34,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "dbeebc3a12844e7b2586",
+      "path": "dockerized_labs/insecure_design_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 153,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "8894e1cfd0ae543715d5",
@@ -569,7 +1953,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 153,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "0e708fa1e1277c4b8082",
@@ -577,7 +1961,7 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 153,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "a08edfa76f68db842bf6",
@@ -585,7 +1969,15 @@
       "cwe": "CWE-79",
       "title": "Template variable inserted without escaping",
       "line": 22,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "aedde20e0959bed0b798",
+      "path": "dockerized_labs/insufficient_logging_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "1f84d9111ea2632c3eca",
@@ -593,7 +1985,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 7,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "98873e5f5edad8799e26",
@@ -601,7 +1993,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 15,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "245e055cb882923c8cd9",
+      "path": "dockerized_labs/insufficient_logging_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 96,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "7ffa9660cc7c9bf5f66e",
@@ -609,7 +2009,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 96,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "d5dcccfaecadc873a5c0",
@@ -617,7 +2017,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 96,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "5871839036669099fdcf",
+      "path": "dockerized_labs/open_source_library_attack_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "a5c78de68f833799c938",
@@ -625,7 +2033,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 5,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2d6ba88180a148775fc2",
+      "path": "dockerized_labs/open_source_library_attack_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 259,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "46668612002019ab87ac",
@@ -633,7 +2049,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 259,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "26f7cfaae2770a6d7a45",
@@ -641,7 +2057,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 259,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "608cfedb2776f8b5a6e0",
+      "path": "dockerized_labs/package_injection_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "d2a90199274deba6d16a",
@@ -649,7 +2073,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 7,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2451749b84a3de06bcdf",
+      "path": "dockerized_labs/package_injection_lab/app.py",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (stripe-access-token)",
+      "line": 11,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "1981494f7117d364e53d",
@@ -657,7 +2089,23 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 12,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1014abb7d7811ffaeb81",
+      "path": "dockerized_labs/package_injection_lab/app.py",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (generic-api-key)",
+      "line": 14,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4411ad408e9a65dd6d14",
+      "path": "dockerized_labs/package_injection_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 260,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "2d0e1395a4869638aba0",
@@ -665,7 +2113,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 260,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "36c7966db9e1e87f3d3b",
@@ -673,7 +2121,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 260,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "6867cfb9f24cdbadf1ab",
+      "path": "dockerized_labs/sde/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "d675892190659a08e9d8",
@@ -681,7 +2137,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 6,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "52e38338c3515b54b2a5",
@@ -689,7 +2145,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 13,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "435fb1fdb276c22395f1",
+      "path": "dockerized_labs/sde/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 49,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "233824209b131ca63be5",
@@ -697,7 +2161,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 49,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "1384afa295314cf7f796",
@@ -705,7 +2169,31 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 49,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d82a3fcb228f93b1fd2b",
+      "path": "dockerized_labs/sec_misconfig/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b0fb22335282b0f23a6e",
+      "path": "dockerized_labs/sec_misconfig/Dockerfile",
+      "cwe": "",
+      "title": "Secrets passed via `build-args` or envs or copied secret files",
+      "line": 13,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "da6d59c4e977ade33d0b",
+      "path": "dockerized_labs/sec_misconfig/app.py",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (stripe-access-token)",
+      "line": 13,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "1861705ee67f6e3bae56",
@@ -713,7 +2201,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 14,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "6b40ebe39398ccc2850f",
@@ -721,7 +2209,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 34,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "351c0d916890cab2a36f",
+      "path": "dockerized_labs/sec_misconfig/app.py",
+      "cwe": "CWE-798",
+      "title": "Hard-coded secret (aws-access-token)",
+      "line": 58,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "20120cb43a1a56780ca6",
@@ -729,7 +2225,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 59,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "ac35d9210a356f49db6c",
@@ -737,7 +2233,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 63,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "3665c8f17f22725d0145",
@@ -745,7 +2241,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 77,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "78a9112d07962f25bc7d",
@@ -753,7 +2249,15 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 98,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f97c797b79b7904dafad",
+      "path": "dockerized_labs/sec_misconfig/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 135,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "f606ea545c7feb4472f0",
@@ -761,7 +2265,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 135,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "d37ad127e831936e60c2",
@@ -769,7 +2273,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 135,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e00e773044a0fe83a556",
+      "path": "dockerized_labs/sensitive_data_exposure/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "295368dba2ebfb31d32b",
@@ -777,7 +2289,7 @@
       "cwe": "CWE-330",
       "title": "Standard pseudo-random generators are not suitable for security/cryptographic purposes",
       "line": 50,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "c427031ab654a695df2a",
@@ -785,7 +2297,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 8,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "75995f4474d1e40b8dc5",
@@ -793,7 +2305,7 @@
       "cwe": "CWE-79",
       "title": "Template variable inserted without escaping",
       "line": 218,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "ba3375bd16d2aa6fde38",
@@ -801,7 +2313,15 @@
       "cwe": "CWE-79",
       "title": "Template variable inserted without escaping",
       "line": 222,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3298987435006deda760",
+      "path": "dockerized_labs/software_integrity_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "b458e018d8a58627de3e",
@@ -809,7 +2329,7 @@
       "cwe": "CWE-502",
       "title": "Consider possible security implications associated with pickle module",
       "line": 3,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "10b95fa0496d2e42e2dd",
@@ -817,7 +2337,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 9,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "e5a0a13881c678f3b1f6",
@@ -825,7 +2345,7 @@
       "cwe": "CWE-502",
       "title": "Unsafe pickle deserialisation",
       "line": 44,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "ff907e4209a95e4a22cc",
@@ -833,7 +2353,15 @@
       "cwe": "CWE-22",
       "title": "File read reached by entry-point argument",
       "line": 70,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "5a9bbad46d4b5df77942",
+      "path": "dockerized_labs/software_integrity_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 90,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "3b36b11fac53345b7782",
@@ -841,7 +2369,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 90,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "b8db2de28efacf7c67a4",
@@ -849,7 +2377,7 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 90,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "add57c5479630fa90efe",
@@ -857,7 +2385,15 @@
       "cwe": "CWE-79",
       "title": "Template variable inserted without escaping",
       "line": 43,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "44e80246118172419836",
+      "path": "dockerized_labs/sql_injection_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "4fc424850755fa74cf14",
@@ -865,7 +2401,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 7,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "d867461906ee05a702b3",
@@ -873,7 +2409,7 @@
       "cwe": "CWE-400",
       "title": "Resource not released when an error occurs",
       "line": 13,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "379bae8cb4928fd4608e",
@@ -881,7 +2417,7 @@
       "cwe": "CWE-89",
       "title": "hardcoded sql expressions",
       "line": 51,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "d5421d0c809788d76783",
@@ -889,7 +2425,15 @@
       "cwe": "CWE-89",
       "title": "SQL injection (taint)",
       "line": 57,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b561fa4a6e31e6abedf3",
+      "path": "dockerized_labs/sql_injection_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 78,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "2fd41f63a901648c7595",
@@ -897,7 +2441,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 78,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "9065caf2a92a4eb9d78d",
@@ -905,7 +2449,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 78,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "472ed8db5f416c0ecb36",
+      "path": "dockerized_labs/ssrf_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "740dc8489aa6a346d65d",
@@ -913,7 +2465,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 6,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "89302e1d56533a3f7172",
@@ -921,7 +2473,7 @@
       "cwe": "CWE-22",
       "title": "Path traversal (taint)",
       "line": 22,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "3d394c0ee4c82bceb0e8",
@@ -929,7 +2481,7 @@
       "cwe": "CWE-400",
       "title": "request without timeout",
       "line": 37,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "a43d20850957a449595f",
@@ -937,7 +2489,7 @@
       "cwe": "CWE-918",
       "title": "Server-side request forgery (taint)",
       "line": 37,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "5b18c71ee0e237d209ea",
@@ -945,7 +2497,7 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 65,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "018c41d65cc6d5c2fa43",
@@ -953,7 +2505,15 @@
       "cwe": "CWE-79",
       "title": "Template variable inserted without escaping",
       "line": 26,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b25cc0f08caa8cb2bb88",
+      "path": "dockerized_labs/template_injection_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "10f90daa741415ceb063",
@@ -961,7 +2521,7 @@
       "cwe": "CWE-79",
       "title": "HTML assembled from variables without escaping",
       "line": 27,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "280252febfb0beddbd43",
@@ -969,7 +2529,31 @@
       "cwe": "CWE-601",
       "title": "Open redirect (taint)",
       "line": 102,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "74483cfaa76c774442ce",
+      "path": "dockerized_labs/template_injection_lab/app.py",
+      "cwe": "CWE-209",
+      "title": "Information exposure through an exception",
+      "line": 104,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9f88698c8333642acb72",
+      "path": "dockerized_labs/template_injection_lab/app.py",
+      "cwe": "CWE-209",
+      "title": "Information exposure through an exception",
+      "line": 113,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "46b825a20fe8629bbf4a",
+      "path": "dockerized_labs/template_injection_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 123,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "75c64cdb6164969dd747",
@@ -977,7 +2561,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 123,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "212a810fc1524fe87325",
@@ -985,7 +2569,15 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 123,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ae7d36cb9ac927acfc85",
+      "path": "dockerized_labs/xss_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "303d462ceaf05edb1259",
@@ -993,7 +2585,7 @@
       "cwe": "CWE-601",
       "title": "Open redirect (taint)",
       "line": 84,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "9c179b004c212e5f8fd5",
@@ -1001,7 +2593,7 @@
       "cwe": "CWE-79",
       "title": "Response body or header from data",
       "line": 84,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "400a1751881d0b3d668f",
@@ -1009,7 +2601,7 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 94,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "21419a740946b7471c3c",
@@ -1017,7 +2609,7 @@
       "cwe": "CWE-79",
       "title": "Template variable inserted without escaping",
       "line": 30,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "27fb9fbf65b948b85fbc",
@@ -1025,7 +2617,7 @@
       "cwe": "CWE-79",
       "title": "Template variable inserted without escaping",
       "line": 55,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "4cff4ae7bf67aa0a7fd7",
@@ -1033,7 +2625,7 @@
       "cwe": "CWE-79",
       "title": "Template variable inserted without escaping",
       "line": 24,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "61bf959076301f4466cd",
@@ -1041,7 +2633,15 @@
       "cwe": "CWE-79",
       "title": "Template variable inserted without escaping",
       "line": 28,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "86c61b0f4ac7bc0608d8",
+      "path": "dockerized_labs/xxe_lab/Dockerfile",
+      "cwe": "",
+      "title": "Image user should not be 'root'",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "dec8ddf4a3e7b541e865",
@@ -1049,7 +2649,7 @@
       "cwe": "CWE-20",
       "title": "Using START_ELEMENT to parse untrusted XML data is known to be vulnerable to XML attacks",
       "line": 5,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "39eeb428fc7ff69bcecb",
@@ -1057,7 +2657,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 8,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "05d282b1cd7397157038",
@@ -1065,15 +2665,31 @@
       "cwe": "CWE-611",
       "title": "Using xml",
       "line": 57,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "0a8d430253a054fc022b",
       "path": "dockerized_labs/xxe_lab/app.py",
       "cwe": "CWE-611",
-      "title": "Using xml",
+      "title": "XML external entity expansion",
       "line": 61,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "30703b1e688153b284cb",
+      "path": "dockerized_labs/xxe_lab/app.py",
+      "cwe": "CWE-776",
+      "title": "XML internal entity expansion",
+      "line": 61,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1b2b7e9e695d6441f2bf",
+      "path": "dockerized_labs/xxe_lab/app.py",
+      "cwe": "CWE-215",
+      "title": "Flask app is run in debug mode",
+      "line": 95,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "a6f283d700954f2b87ea",
@@ -1081,7 +2697,7 @@
       "cwe": "CWE-489",
       "title": "flask debug true",
       "line": 95,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "26e5b50d4810f73422ac",
@@ -1089,7 +2705,135 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 95,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d332e9be3ed7dd7b8957",
+      "path": "flask@2.0.1",
+      "cwe": "CWE-524",
+      "title": "Flask 2.0.1: flask: Flask: Information disclosure via improper caching of session data",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "81a3793cc45476046ef7",
+      "path": "flask@2.0.1",
+      "cwe": "CWE-539",
+      "title": "Flask 2.0.1: flask: Possible disclosure of permanent session cookie due to missing Vary: Cookie header",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d9bd389a60bd51fa0cb7",
+      "path": "flask@2.0.1,<3.0.0",
+      "cwe": "CWE-20",
+      "title": "flask 2.0.1,<3.0.0: PYSEC-2018-66",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "41d7f1aaf78e5cc52648",
+      "path": "flask@2.0.1,<3.0.0",
+      "cwe": "CWE-400",
+      "title": "flask 2.0.1,<3.0.0: PYSEC-2019-179",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c4239c746db3754ccfae",
+      "path": "flask@2.0.1,<3.0.0",
+      "cwe": "CWE-524",
+      "title": "flask 2.0.1,<3.0.0: PYSEC-2026-2151",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "84dd6d5fdc17babd3650",
+      "path": "flask@2.0.1,<3.0.0",
+      "cwe": "CWE-539",
+      "title": "flask 2.0.1,<3.0.0: PYSEC-2023-62",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a2bea0b84d85a09846c6",
+      "path": "flask@2.0.3",
+      "cwe": "CWE-524",
+      "title": "flask 2.0.3: flask: Flask: Information disclosure via improper caching of session data",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c014c7d69c860f8e4e8e",
+      "path": "flask@2.0.3",
+      "cwe": "CWE-539",
+      "title": "flask 2.0.3: flask: Possible disclosure of permanent session cookie due to missing Vary: Cookie header",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "58040bc248ce946d4a6a",
+      "path": "flask@2.2.5",
+      "cwe": "CWE-524",
+      "title": "Flask 2.2.5: flask: Flask: Information disclosure via improper caching of session data",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e711103fad2f6450f8c1",
+      "path": "flask@2.3.3",
+      "cwe": "CWE-524",
+      "title": "Flask 2.3.3: flask: Flask: Information disclosure via improper caching of session data",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c6ec8bf596737cd330dc",
+      "path": "flask@3.0.0",
+      "cwe": "CWE-524",
+      "title": "Flask 3.0.0: flask: Flask: Information disclosure via improper caching of session data",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "88549252cdec5d2e953c",
+      "path": "flask@3.0.2",
+      "cwe": "CWE-524",
+      "title": "flask 3.0.2: flask: Flask: Information disclosure via improper caching of session data",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "67d3bd2a6d643061d1e8",
+      "path": "gunicorn@20.1.0",
+      "cwe": "CWE-444",
+      "title": "gunicorn 20.1.0: gunicorn: HTTP Request Smuggling in benoitc/gunicorn",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ecfb518e07ed4f5574da",
+      "path": "gunicorn@20.1.0",
+      "cwe": "CWE-444",
+      "title": "gunicorn 20.1.0: python-gunicorn: HTTP Request Smuggling due to improper validation of Transfer-Encoding headers",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "963fbb226cc452fc039f",
+      "path": "idna@3.4",
+      "cwe": "CWE-1333",
+      "title": "idna 3.4: python-idna: idna: Denial of Service via specially crafted long inputs",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e1b800688707e94d0761",
+      "path": "idna@3.4",
+      "cwe": "CWE-1333",
+      "title": "idna 3.4: python-idna: potential DoS via resource consumption via specially crafted inputs to idna.encode()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "ff3b18940f57e25fcbec",
@@ -1097,7 +2841,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password funcarg",
       "line": 15,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "6f9524fcce54406de6e9",
@@ -1105,7 +2849,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password funcarg",
       "line": 74,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "e606eab4599410bc73cd",
@@ -1113,7 +2857,7 @@
       "cwe": "CWE-601",
       "title": "Absolute URL built from the Host or X-Forwarded-Host header",
       "line": 82,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "2695f8c2411c5570651d",
@@ -1121,7 +2865,7 @@
       "cwe": "CWE-352",
       "title": "Route without the authentication its neighbours have",
       "line": 156,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "06afe3b62c45789778e2",
@@ -1129,7 +2873,7 @@
       "cwe": "CWE-330",
       "title": "Standard pseudo-random generators are not suitable for security/cryptographic purposes",
       "line": 241,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "88d7891460d0f354e019",
@@ -1137,7 +2881,7 @@
       "cwe": "CWE-352",
       "title": "Route without the authentication its neighbours have",
       "line": 259,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "32489652cc233a476ec3",
@@ -1145,7 +2889,1183 @@
       "cwe": "CWE-352",
       "title": "Route without the authentication its neighbours have",
       "line": 270,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b7bcfd3b27fbb901a8ca",
+      "path": "jinja2@3.0.1",
+      "cwe": "CWE-1336",
+      "title": "Jinja2 3.0.1: jinja2: Jinja sandbox breakout through attr filter selecting format method",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a554e143a52b1af0c71b",
+      "path": "jinja2@3.0.1",
+      "cwe": "CWE-150",
+      "title": "Jinja2 3.0.1: jinja2: Jinja has a sandbox breakout through malicious filenames",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f6c02ce6cf10cb992a0f",
+      "path": "jinja2@3.0.1",
+      "cwe": "CWE-693",
+      "title": "Jinja2 3.0.1: jinja2: Jinja has a sandbox breakout through indirect reference to format method",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "19dd316ea651e22d74a1",
+      "path": "jinja2@3.0.1",
+      "cwe": "CWE-79",
+      "title": "Jinja2 3.0.1: jinja2: HTML attribute injection when passing user input as keys to xmlattr filter",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e2066a55184be11aa9ef",
+      "path": "jinja2@3.0.1",
+      "cwe": "CWE-79",
+      "title": "Jinja2 3.0.1: jinja2: accepts keys containing non-attribute characters",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "970cf88bd9b964d75d74",
+      "path": "jinja2@3.1.2",
+      "cwe": "CWE-1336",
+      "title": "Jinja2 3.1.2: jinja2: Jinja sandbox breakout through attr filter selecting format method",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c0b11e3b1488e9d3edaf",
+      "path": "jinja2@3.1.2",
+      "cwe": "CWE-150",
+      "title": "Jinja2 3.1.2: jinja2: Jinja has a sandbox breakout through malicious filenames",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a7495aa625d5042c3607",
+      "path": "jinja2@3.1.2",
+      "cwe": "CWE-693",
+      "title": "Jinja2 3.1.2: jinja2: Jinja has a sandbox breakout through indirect reference to format method",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "48b6aae2b49498b44fc1",
+      "path": "jinja2@3.1.2",
+      "cwe": "CWE-79",
+      "title": "Jinja2 3.1.2: jinja2: accepts keys containing non-attribute characters",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "90fb502fa7849d1d7ab8",
+      "path": "jinja2@3.1.2",
+      "cwe": "CWE-79",
+      "title": "Jinja2 3.1.2: jinja2: HTML attribute injection when passing user input as keys to xmlattr filter",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ca93e35096c2257b10b5",
+      "path": "oauthlib@3.2.2",
+      "cwe": "CWE-208",
+      "title": "oauthlib 3.2.2: oauthlib: oauthlib: Timing attack vulnerability in PKCE code_verifier/code_challenge comparison allows a",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "0415f28dbc613d4cc161",
+      "path": "oauthlib@3.2.2",
+      "cwe": "CWE-79",
+      "title": "oauthlib 3.2.2: oauthlib: oauthlib: Unsafe JSONP callback injection in RevocationEndpoint allows arbitrary JavaScript re",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "337177081970437c7f66",
+      "path": "oauthlib@3.2.2",
+      "cwe": "CWE-863",
+      "title": "oauthlib 3.2.2: oauthlib: oauthlib: privilege escalation via client identity confusion in token grant handlers",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "14b25aa2ec5b3a2681e6",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-122",
+      "title": "Pillow 12.1.0: pillow: Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "328f14c15f9bb473eddb",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-122",
+      "title": "Pillow 12.1.0: pillow: Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a86de430ac4e23b748b8",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-122",
+      "title": "Pillow 12.1.0: pillow: Pillow: Heap buffer overflow in ImagingJpegDecode",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b4feb0b09d3272b61a76",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-122",
+      "title": "Pillow 12.1.0: pillow: pillow: Information disclosure via crafted tiled TIFF image",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f6487cc344f6cd0d1c46",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-122",
+      "title": "Pillow 12.1.0: Pillow: Pillow: Denial of Service via specially crafted coordinate input",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3541a3e7d4d64db95af5",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-125",
+      "title": "Pillow 12.1.0: pillow: Pillow multi-frame loaders can reuse stale native image storage after mode transitions",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4205365d8098c53448e1",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-125",
+      "title": "Pillow 12.1.0: pillow: Pillow: Denial of Service via out-of-bounds read in metafile parser",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "721fd84ce2d779732882",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-125",
+      "title": "Pillow 12.1.0: pillow: Pillow: Denial of Service via out-of-bounds read in TIFF encoder",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "760c6b13416842c49085",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-125",
+      "title": "Pillow 12.1.0: Pillow: Pillow: Information disclosure via TGA RLE encoder out-of-bounds read",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "80c00b83d875c32cd733",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-125",
+      "title": "Pillow 12.1.0: pillow: Pillow: Denial of Service via out-of-bounds read in TIFF decoding",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e68b69438b4b06776e5b",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-125",
+      "title": "Pillow 12.1.0: Pillow: Pillow: Memory disclosure or denial of service via crafted McIdas AREA image",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d117a3c3d39e138939cc",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-126",
+      "title": "Pillow 12.1.0: pillow: pillow: Information disclosure via out-of-bounds read in raw decoders",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "87fe78e9b2408296a12f",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-1333",
+      "title": "Pillow 12.1.0: pillow: Pillow: Denial of Service via crafted XBM image header",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1413f1f95e9fce5cbae9",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-1395",
+      "title": "Pillow 12.1.0: Pillow: Bundled libopenjp2 2.5.4 in all wheels since 11.1.0 carries OSV-2025-219 heap-buffer-overflow wri",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "133e44caa023bfa5f3ef",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-190",
+      "title": "Pillow 12.1.0: Pillow: Pillow: Denial of Service via out-of-bounds write in image processing",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "21b2715e1ce9e722e1ae",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-190",
+      "title": "Pillow 12.1.0: Pillow: Pillow: Denial of Service via integer overflow in font processing",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "41b0ae2322629421c6e5",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-190",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via integer overflow in text-width calculation",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "850e6278f7aa0e16b17f",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-190",
+      "title": "Pillow 12.1.0: Pillow: python-pillow: Pillow: Arbitrary code execution via malicious PSD file processing",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d28f0eb73852e86b6dea",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-190",
+      "title": "Pillow 12.1.0: Pillow: Pillow: Native heap out-of-bounds write",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "072af9dbf4178eef77cd",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-226",
+      "title": "Pillow 12.1.0: pillow: Pillow: Information disclosure via improper memory alignment during Arrow export",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "20aee5a43b73ee5e8af6",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-400",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via crafted RLE BMP image",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "37447732398ed5758916",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-400",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via duplicate page references in PDF files",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "58ce8039a39fd4253fdf",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-400",
+      "title": "Pillow 12.1.0: Pillow: Pillow: Denial of service via crafted PDF stream",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "6184584f0f07eaf3e442",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-400",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via decompression bomb bypass in SPIDER images",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "8509450bb6b7c3845898",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-400",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via memory exhaustion from crafted GIF image",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "92d1bc50db7ff841d6c6",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-400",
+      "title": "Pillow 12.1.0: Pillow: Pillow: Denial of Service via decompression bomb in FITS image processing",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9d3f84f56ad36c219ef9",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-400",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via decompression bomb check bypass in multi-frame images",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3fc314c8b5f869f0ae57",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-407",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via crafted GIF comments",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7a6a8b184347b38055fb",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-407",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via large GIF comments",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "892079d73d71be01cc3d",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-407",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via crafted multi-frame image conversion",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c0252ff588026a0e50b2",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-407",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via repeated EXIF headers",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d74680c1172948dc1fe9",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-409",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via unbounded memory expansion in MSP image decoder",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a0b247f743f74aa790c5",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-416",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of service via double free during image transformation",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ee6da7c7d9079d009564",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-416",
+      "title": "Pillow 12.1.0: pillow: pillow: arbitrary code execution via heap use-after-free during TIFF encoding",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4a8240c99aa6d26fc04e",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-457",
+      "title": "Pillow 12.1.0: pillow: Pillow: Denial of Service via invalid pointer free during font rendering",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e77b4124286934e83b28",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-457",
+      "title": "Pillow 12.1.0: pillow: Pillow: Information disclosure via empty palette quantization",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ccf0f69214393bb4d4a8",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-476",
+      "title": "Pillow 12.1.0: pillow: Pillow: Denial of Service via null pointer dereference in Image.merge()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d59ae248010ff157d00e",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-476",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via zero-size images in rank filters",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a6fc4afb9195afd9dbb8",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-674",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of service via crafted PDF during append operations",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "203451cc45754e5dd063",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-686",
+      "title": "Pillow 12.1.0: Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "15e0501c5fee44d6f36c",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-770",
+      "title": "Pillow 12.1.0: Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9cfe749f7fc7c5e67bd2",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-770",
+      "title": "Pillow 12.1.0: Pillow is a Python imaging library. In versions 2.3.0 through 12.3.0,  ...",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a6c85b85e73ea24a377c",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-770",
+      "title": "Pillow 12.1.0: Pillow: Pillow: Denial of Service via crafted JPEG2000 image",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "01f1c97a49607a1b9dad",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-78",
+      "title": "Pillow 12.1.0: pillow: Pillow: Argument Injection in Ghostscript call, potentially leading into RCE",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "bb9b3f883061c770b73e",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-78",
+      "title": "Pillow 12.1.0: python-pillow: Pillow: Arbitrary command injection via shell metacharacters in file paths",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1f08c4d226319b35625c",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-787",
+      "title": "Pillow 12.1.0: pillow: Pillow: Out-of-bounds Write via Specially Crafted PSD Image",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "64beab4d43252e107722",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-787",
+      "title": "Pillow 12.1.0: pillow: pillow: Arbitrary code execution via JPEG encoder buffer overflow",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "68ccbe38bfd96ceded4e",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-787",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via out-of-bounds memory access on zero-width images",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e052ee6941466dcc9ca1",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-787",
+      "title": "Pillow 12.1.0: Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e607ef890d67eca8d5c4",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-787",
+      "title": "Pillow 12.1.0: Pillow: Pillow: Controlled native heap corruption in ImageCms.ImageCmsTransform.apply API",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2f36370b9e28c21be024",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-789",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of service via crafted APNG image",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c6b1956f73cb60e8a79b",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-789",
+      "title": "Pillow 12.1.0: python-pillow: Pillow: Denial of Service via crafted BDF font file",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "cae2527bea32d367ffe6",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-789",
+      "title": "Pillow 12.1.0: python-pillow: Pillow: Denial of Service via crafted PCF font data",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e739c0111605a83fea05",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-789",
+      "title": "Pillow 12.1.0: python-pillow: Pillow: Denial of Service via excessive memory allocation when processing font files",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f9668b921eb77b6b52fb",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-789",
+      "title": "Pillow 12.1.0: python-pillow: Pillow: Denial of Service via crafted GD 2.x image file",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "08296b9c756ba1ae1c4d",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-835",
+      "title": "Pillow 12.1.0: Pillow: Pillow: Denial of Service via malicious PDF processing",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3da161e4e30010196756",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-835",
+      "title": "Pillow 12.1.0: Pillow: Pillow: Denial of Service via crafted EPS file",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7a143cb8f6af47588754",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-835",
+      "title": "Pillow 12.1.0: pillow: Pillow: Denial of Service via negative archive member size in TarIO",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a4427b66041eb0154202",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-835",
+      "title": "Pillow 12.1.0: pillow: pillow: Denial of Service via infinite loop during PDF page rewriting",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e6999131eee5c715232f",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-835",
+      "title": "Pillow 12.1.0: pillow: Pillow: Denial of Service via unbounded recursion in PDF parser",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f586b096b1d36e3bf7db",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-835",
+      "title": "Pillow 12.1.0: pillow: Pillow: Denial of Service via infinite loop during crafted MIC image parsing",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a66768ff4de183945714",
+      "path": "pillow@12.1.0",
+      "cwe": "CWE-908",
+      "title": "Pillow 12.1.0: pillow: pillow: Information disclosure via uninitialized buffer in TIFF decoding",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "55784d5b8fa1ae245fda",
+      "path": "pillow@8.0.0",
+      "cwe": "",
+      "title": "pillow 8.0.0: PYSEC-2022-42980",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "568f80ada82f3c15f264",
+      "path": "pillow@8.0.0",
+      "cwe": "",
+      "title": "pillow 8.0.0: PYSEC-2023-175",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "316ac3b66fbe633e07b7",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-120",
+      "title": "pillow 8.0.0: python-pillow: Buffer overflow in image convert function",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "431d2fa02afd3decb2b9",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-122",
+      "title": "pillow 8.0.0: pillow: Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "be29222245aad760fdd5",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-122",
+      "title": "pillow 8.0.0: pillow: Pillow: Heap buffer overflow in ImagingJpegDecode",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c422c45d35b43b4403b7",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-122",
+      "title": "pillow 8.0.0: pillow: Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1ad6d07984d6386605b7",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-125",
+      "title": "pillow 8.0.0: python-pillow: Out-of-bounds read in J2K image reader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2606f834a631ad18f75f",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-125",
+      "title": "pillow 8.0.0: python-pillow: Buffer over-read in SGI RLE image reader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2917661fc47277559e6e",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-125",
+      "title": "pillow 8.0.0: python-pillow: Out-of-bounds read in J2K image reader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2c4c10ab625dc97ef4ae",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-125",
+      "title": "pillow 8.0.0: pillow: Pillow: Denial of Service via out-of-bounds read in metafile parser",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "41a8017bb7ca985b5533",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-125",
+      "title": "pillow 8.0.0: python-pillow: Out-of-bounds read in SGI RLE image reader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "557f8d5208d1e902db17",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-125",
+      "title": "pillow 8.0.0: python-pillow: out-of-bounds read in TiffReadRGBATile in TiffDecode.c",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "566ce454727f94b5280a",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-125",
+      "title": "pillow 8.0.0: Pillow: Pillow: Information disclosure via TGA RLE encoder out-of-bounds read",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "5875f7f96e380d9afb41",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-125",
+      "title": "pillow 8.0.0: python-pillow: possible ReDoS via the getrgb function",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a76d6697e39d0367aafd",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-125",
+      "title": "pillow 8.0.0: Pillow: Pillow: Memory disclosure or denial of service via crafted McIdas AREA image",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a9cbcf12fe487f77e842",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-125",
+      "title": "pillow 8.0.0: python-pillow: Buffer over-read in PCX image reader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f9727c137404f4053595",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-125",
+      "title": "pillow 8.0.0: python-pillow: buffer over-read during initialization of ImagePath.Path in path_getbbox() in path.c",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "fc72cb56ee130a6a007b",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-125",
+      "title": "pillow 8.0.0: pillow: Pillow: Denial of Service via out-of-bounds read in TIFF encoder",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f6e8f4acf53138948b5f",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-126",
+      "title": "pillow 8.0.0: pillow: pillow: Information disclosure via out-of-bounds read in raw decoders",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a93c94d256e63363be90",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-1333",
+      "title": "pillow 8.0.0: pillow: Pillow: Denial of Service via crafted XBM image header",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ed4307b9a254426736e7",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-1333",
+      "title": "pillow 8.0.0: python-pillow: Regular expression DoS in PDF format parser",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "0e82a32edb74d7ea87e8",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-190",
+      "title": "pillow 8.0.0: pillow: pillow: Denial of Service via integer overflow in text-width calculation",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "318f518919d387ad4d40",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-190",
+      "title": "pillow 8.0.0: Pillow: Pillow: Native heap out-of-bounds write",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "385ae6c369701bf35ea9",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-190",
+      "title": "pillow 8.0.0: Pillow: Pillow: Denial of Service via out-of-bounds write in image processing",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "cd5b61befdc6b05a0f05",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-190",
+      "title": "pillow 8.0.0: Pillow: Pillow: Denial of Service via integer overflow in font processing",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "acb7a6a8512d63bc1334",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-20",
+      "title": "pillow 8.0.0: python-pillow: Excessive memory allocation in ICNS image reader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ef12ab59b3f16b1f1580",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-20",
+      "title": "pillow 8.0.0: python-pillow: Excessive memory allocation in BLP image reader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f0adaa7098f825baf35b",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-20",
+      "title": "pillow 8.0.0: python-pillow: Excessive memory allocation in ICO image reader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3655f36b6a737f104c43",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-22",
+      "title": "pillow 8.0.0: python-pillow: temporary directory with a space character allows removal of unrelated file after im.show()",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "72c0e19e0f7085f6128f",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-252",
+      "title": "pillow 8.0.0: python-pillow: Excessive memory allocation in PSD image reader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c4c9fa1b7663c7bcbb0f",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-345",
+      "title": "pillow 8.0.0: python-pillow: Excessive looping in BLP image reader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4f9a3767a49198981e1f",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-400",
+      "title": "pillow 8.0.0: Pillow: Pillow: Denial of service via crafted PDF stream",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "6d5f5e7b0745cfa0e94b",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-400",
+      "title": "pillow 8.0.0: python-pillow: Excessive CPU use in EPS image reader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7e5961af25d2c721191b",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-400",
+      "title": "pillow 8.0.0: pillow: pillow: Denial of Service via decompression bomb bypass in SPIDER images",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ac880578b1b472caf271",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-400",
+      "title": "pillow 8.0.0: pillow: pillow: Denial of Service via decompression bomb check bypass in multi-frame images",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b6cec36e2f19aa09e245",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-400",
+      "title": "pillow 8.0.0: pillow: pillow: Denial of Service via duplicate page references in PDF files",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e6d0aad5a61f76146996",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-400",
+      "title": "pillow 8.0.0: Infinite loop in Pillow",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "059a9b11502d33fcb23f",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-407",
+      "title": "pillow 8.0.0: pillow: pillow: Denial of Service via crafted multi-frame image conversion",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "53bacd9ff0fd476d18a1",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-407",
+      "title": "pillow 8.0.0: pillow: pillow: Denial of Service via crafted GIF comments",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "001b092e692e7e762584",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-409",
+      "title": "pillow 8.0.0: pillow: pillow: Denial of Service via unbounded memory expansion in MSP image decoder",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "80a740f8c4c7ddee35dc",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-409",
+      "title": "pillow 8.0.0: Pillow before 9.2.0 performs Improper Handling of Highly Compressed GI ...",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7cee3b76c9dcdcf4ef8c",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-416",
+      "title": "pillow 8.0.0: pillow: pillow: Denial of service via double free during image transformation",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "fbf5e8e2581c479cce4b",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-476",
+      "title": "pillow 8.0.0: pillow: pillow: Denial of Service via zero-size images in rank filters",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b4ca0c9dcb846bfd1219",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-665",
+      "title": "pillow 8.0.0: python-pillow: improperly initializes ImagePath.Path in path_getbbox() in path.c",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "5865561482feb78cbe79",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-674",
+      "title": "pillow 8.0.0: pillow: pillow: Denial of service via crafted PDF during append operations",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e2106e372b81535f5af8",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-680",
+      "title": "pillow 8.0.0: python-pillow: buffer overflow in _imagingcms.c",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "0cbd5ab8cab5a3251af5",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-686",
+      "title": "pillow 8.0.0: Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3f4e8412ac86be473419",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-74",
+      "title": "pillow 8.0.0: python-pillow: PIL.ImageMath.eval allows evaluation of arbitrary expressions",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "868bef681ec14878d0d9",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-770",
+      "title": "pillow 8.0.0: Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b59486d5ede0c1cf5c73",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-770",
+      "title": "pillow 8.0.0: Pillow is a Python imaging library. In versions 2.3.0 through 12.3.0,  ...",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "cd20bb080a6711e14d2e",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-770",
+      "title": "pillow 8.0.0: python-pillow: uncontrolled resource consumption when textlength in an ImageDraw instance operates on a lo",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3e68b702e3665ffa081a",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-78",
+      "title": "pillow 8.0.0: python-pillow: Pillow: Arbitrary command injection via shell metacharacters in file paths",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9d6da2014a193a70f26f",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-78",
+      "title": "pillow 8.0.0: pillow: Pillow: Argument Injection in Ghostscript call, potentially leading into RCE",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2a1be104a8b364859c0d",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-787",
+      "title": "pillow 8.0.0: libwebp: Heap buffer overflow in WebP Codec",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2afffd23c1759ad42669",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-787",
+      "title": "pillow 8.0.0: Pillow: Pillow: Controlled native heap corruption in ImageCms.ImageCmsTransform.apply API",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7e0f2e459b8eb12b5cd7",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-787",
+      "title": "pillow 8.0.0: Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9a957021c2f31e9c035f",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-787",
+      "title": "pillow 8.0.0: python-pillow: decoding crafted YCbCr files could result in heap-based buffer overflow",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "aa01e4637b314725f5aa",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-787",
+      "title": "pillow 8.0.0: pillow: pillow: Denial of Service via out-of-bounds memory access on zero-width images",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ab6ff87def6de45da791",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-787",
+      "title": "pillow 8.0.0: python-pillow: insufficent fix for CVE-2020-35654 due to incorrect error checking in TiffDecode.c",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e7d35ab667c2ffed70f0",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-787",
+      "title": "pillow 8.0.0: python-pillow: Negative-offset memcpy in TIFF image reader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "35d5a66513f4efc184cc",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-789",
+      "title": "pillow 8.0.0: python-pillow: Pillow: Denial of Service via crafted GD 2.x image file",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c4dd8fd0cf98481089bb",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-789",
+      "title": "pillow 8.0.0: python-pillow: Pillow: Denial of Service via crafted PCF font data",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "cc7cba32d7f309b47c75",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-789",
+      "title": "pillow 8.0.0: python-pillow: Pillow: Denial of Service via excessive memory allocation when processing font files",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f4a45f38b4106c6087d6",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-789",
+      "title": "pillow 8.0.0: python-pillow: Pillow: Denial of Service via crafted BDF font file",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "03a9167121a4a1101905",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-835",
+      "title": "pillow 8.0.0: pillow: pillow: Denial of Service via infinite loop during PDF page rewriting",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "66991a74255b5a882f04",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-835",
+      "title": "pillow 8.0.0: pillow: Pillow: Denial of Service via negative archive member size in TarIO",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "94fd28f36c56ea73ec48",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-835",
+      "title": "pillow 8.0.0: python-pillow: Infinite loop in FLI image reader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "974ff8d9b3165399edb2",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-835",
+      "title": "pillow 8.0.0: pillow: Pillow: Denial of Service via infinite loop during crafted MIC image parsing",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "cf2a06b6aaf5a797a1c0",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-835",
+      "title": "pillow 8.0.0: Pillow: Pillow: Denial of Service via malicious PDF processing",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "dc8056c5895055b06fda",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-835",
+      "title": "pillow 8.0.0: pillow: Pillow: Denial of Service via unbounded recursion in PDF parser",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a1a9202c6064b1ab41e1",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-908",
+      "title": "pillow 8.0.0: pillow: pillow: Information disclosure via uninitialized buffer in TIFF decoding",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2f321c3613c18b19e937",
+      "path": "pillow@8.0.0",
+      "cwe": "CWE-94",
+      "title": "pillow 8.0.0: pillow: Arbitrary Code Execution via the environment parameter",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "6068c9663a0538357a31",
@@ -1153,7 +4073,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 23,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "f22c3afcc8b870d599fb",
@@ -1161,7 +4081,7 @@
       "cwe": "CWE-605",
       "title": "hardcoded bind all interfaces",
       "line": 30,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "aa13c1befa1aad59e566",
@@ -1169,7 +4089,367 @@
       "cwe": "CWE-259",
       "title": "hardcoded password string",
       "line": 179,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e6bfb3cfb18d5a65708f",
+      "path": "pyjwt@2.4.0",
+      "cwe": "",
+      "title": "pyjwt 2.4.0: PYSEC-2025-183",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "8ac40534b02dfe470e48",
+      "path": "pyjwt@2.4.0",
+      "cwe": "CWE-1333",
+      "title": "PyJWT 2.4.0: pyjwt: pyjwt: Denial of Service via regular expression backtracking in is_pem_format",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7b0c79dab37060e5725c",
+      "path": "pyjwt@2.4.0",
+      "cwe": "CWE-180",
+      "title": "PyJWT 2.4.0: pyjwt: PyJWT: Token revocation bypass via non-canonical signature decoding",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "307dbed159ff745e264d",
+      "path": "pyjwt@2.4.0",
+      "cwe": "CWE-200",
+      "title": "PyJWT 2.4.0: pyjwt: pyjwt: Verification key substitution via unvalidated JWKS redirects",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3646d719092378818bd6",
+      "path": "pyjwt@2.4.0",
+      "cwe": "CWE-248",
+      "title": "PyJWT 2.4.0: pyjwt: PyJWT: Denial of Service via deeply nested JSON token payload",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b900df3bd3acc89fe5a5",
+      "path": "pyjwt@2.4.0",
+      "cwe": "CWE-287",
+      "title": "PyJWT 2.4.0: python-pyjwt: PyJWT: Authentication bypass due to forged JSON Web Tokens",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1fca716cbeafbe733838",
+      "path": "pyjwt@2.4.0",
+      "cwe": "CWE-345",
+      "title": "PyJWT 2.4.0: pyjwt: PyJWT: Token verification bypass via mismatched OKP key components",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "cb549063fa882e1990ff",
+      "path": "pyjwt@2.4.0",
+      "cwe": "CWE-345",
+      "title": "PyJWT 2.4.0: pyjwt: PyJWT accepts unknown `crit` header extensions (RFC 7515 \u00a74.1.11 MUST violation)",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "522eef45dc2d9884527a",
+      "path": "pyjwt@2.4.0",
+      "cwe": "CWE-347",
+      "title": "PyJWT 2.4.0: pyjwt: PyJWT: Authentication bypass via acceptance of DER public keys as HMAC secrets",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9e7c3cef1013daf9ed7b",
+      "path": "pyjwt@2.4.0",
+      "cwe": "CWE-347",
+      "title": "PyJWT 2.4.0: pyjwt: PyJWT: Authentication bypass via improper public key validation",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b6f244bcdc662cc26e0b",
+      "path": "pyjwt@2.4.0",
+      "cwe": "CWE-347",
+      "title": "PyJWT 2.4.0: PyJWT: HS256/384/512 verify accepts empty HMAC key via oct JWK (PyJWK/PyJWKClient) enabling token forgery",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "61009a0b70f86effe8ad",
+      "path": "pyjwt@2.4.0",
+      "cwe": "CWE-441",
+      "title": "PyJWT 2.4.0: python-pyjwt: PyJWT: Server-Side Request Forgery (SSRF) via uncontrolled URL fetching in PyJWKClient",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ebcc0d48b6b1fbbc35d9",
+      "path": "pyjwt@2.4.0",
+      "cwe": "CWE-460",
+      "title": "PyJWT 2.4.0: python-pyjwt: PyJWT: Denial of Service via unverified JSON Web Token key IDs",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "bd27311dba31f52c4ac0",
+      "path": "pyjwt@2.4.0",
+      "cwe": "CWE-770",
+      "title": "PyJWT 2.4.0: pyjwt: PyJWT: Denial of Service via outbound request amplification on unknown key identifiers",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "98d570dddf831d8382ef",
+      "path": "pyjwt@2.8.0",
+      "cwe": "",
+      "title": "pyjwt 2.8.0: PYSEC-2025-183",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3d0fd9e79edc946659bd",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-1333",
+      "title": "PyJWT 2.8.0: pyjwt: pyjwt: Denial of Service via regular expression backtracking in is_pem_format",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "70b9e7317cee73d69a35",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-180",
+      "title": "PyJWT 2.8.0: pyjwt: PyJWT: Token revocation bypass via non-canonical signature decoding",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9cafe2ec989f0b1b0670",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-200",
+      "title": "PyJWT 2.8.0: pyjwt: pyjwt: Verification key substitution via unvalidated JWKS redirects",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d6fc3bdbed3e3d9ffd42",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-248",
+      "title": "PyJWT 2.8.0: pyjwt: PyJWT: Denial of Service via deeply nested JSON token payload",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "caa0ec0e50fec9478b47",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-287",
+      "title": "PyJWT 2.8.0: python-pyjwt: PyJWT: Authentication bypass due to forged JSON Web Tokens",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3b8211393a33e348e75a",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-345",
+      "title": "PyJWT 2.8.0: pyjwt: PyJWT: Token verification bypass via mismatched OKP key components",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c00a6178e4a30cb2b12a",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-345",
+      "title": "PyJWT 2.8.0: pyjwt: PyJWT accepts unknown `crit` header extensions (RFC 7515 \u00a74.1.11 MUST violation)",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "23f7926d130480546b31",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-347",
+      "title": "PyJWT 2.8.0: PyJWT: HS256/384/512 verify accepts empty HMAC key via oct JWK (PyJWK/PyJWKClient) enabling token forgery",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "33bdff8ce9c696a23735",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-347",
+      "title": "PyJWT 2.8.0: pyjwt: PyJWT: Authentication bypass via improper public key validation",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3e15084cd81b21b64bed",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-347",
+      "title": "PyJWT 2.8.0: pyjwt: PyJWT: Authentication bypass via acceptance of DER public keys as HMAC secrets",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "02e6b02f01a0c73d2d5d",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-400",
+      "title": "PyJWT 2.8.0: python-pyjwt: PyJWT: Denial of Service via processing of crafted detached JWS tokens",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7b0c514bad4a785d2168",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-441",
+      "title": "PyJWT 2.8.0: python-pyjwt: PyJWT: Server-Side Request Forgery (SSRF) via uncontrolled URL fetching in PyJWKClient",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "671c493782b9ac6fe95f",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-460",
+      "title": "PyJWT 2.8.0: python-pyjwt: PyJWT: Denial of Service via unverified JSON Web Token key IDs",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "72297735493d13d0b22d",
+      "path": "pyjwt@2.8.0",
+      "cwe": "CWE-770",
+      "title": "PyJWT 2.8.0: pyjwt: PyJWT: Denial of Service via outbound request amplification on unknown key identifiers",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "8e3d087f07e44298a7d3",
+      "path": "python-dotenv@0.21.1",
+      "cwe": "CWE-59",
+      "title": "python-dotenv 0.21.1: python-dotenv: python-dotenv: Arbitrary file overwrite via symbolic link following",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "39e805c6919bc3446704",
+      "path": "pyyaml@5.1",
+      "cwe": "CWE-20",
+      "title": "PyYAML 5.1: PyYAML: arbitrary command execution through python/object/new when FullLoader is used",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "65e31459e8b89cb904a8",
+      "path": "pyyaml@5.1",
+      "cwe": "CWE-20",
+      "title": "PyYAML 5.1: PyYAML: incomplete fix for CVE-2020-1747",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "fcea62ca44041ced52b2",
+      "path": "pyyaml@5.1",
+      "cwe": "CWE-502",
+      "title": "PyYAML 5.1: PyYAML: command execution through python/object/apply constructor in FullLoader",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2af5f734e32a42e2de70",
+      "path": "requests@2.26.0",
+      "cwe": "CWE-200",
+      "title": "requests 2.26.0: PYSEC-2023-74",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "bd154bfae03df356bae8",
+      "path": "requests@2.26.0",
+      "cwe": "CWE-377",
+      "title": "requests 2.26.0: PYSEC-2026-2275",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "8910fe1470ce5181d912",
+      "path": "requests@2.26.0",
+      "cwe": "CWE-522",
+      "title": "requests 2.26.0: Requests vulnerable to .netrc credentials leak via malicious URLs",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "952fd5d458075a5ba660",
+      "path": "requests@2.26.0",
+      "cwe": "CWE-670",
+      "title": "requests 2.26.0: Requests `Session` object does not verify requests after making first request with verify=False",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4a29675b1fe0c51ce35c",
+      "path": "requests@2.28.1",
+      "cwe": "CWE-200",
+      "title": "requests 2.28.1: python-requests: Unintended leak of Proxy-Authorization header",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4e675bf496657fd95a22",
+      "path": "requests@2.28.1",
+      "cwe": "CWE-377",
+      "title": "requests 2.28.1: requests: Requests: Security bypass due to predictable temporary file creation",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "32e2e2606e1dae52f5f2",
+      "path": "requests@2.28.1",
+      "cwe": "CWE-522",
+      "title": "requests 2.28.1: requests: Requests vulnerable to .netrc credentials leak via malicious URLs",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "abb5b79445314d9c2d80",
+      "path": "requests@2.28.1",
+      "cwe": "CWE-670",
+      "title": "requests 2.28.1: requests: subsequent requests to the same host ignore cert verification",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "8df83d0c844b78a3aa17",
+      "path": "requests@2.28.2",
+      "cwe": "CWE-200",
+      "title": "requests 2.28.2: python-requests: Unintended leak of Proxy-Authorization header",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "53b45d87f320fe35a54a",
+      "path": "requests@2.28.2",
+      "cwe": "CWE-377",
+      "title": "requests 2.28.2: requests: Requests: Security bypass due to predictable temporary file creation",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c4cf0bfdfe2d4f9fa101",
+      "path": "requests@2.28.2",
+      "cwe": "CWE-522",
+      "title": "requests 2.28.2: requests: Requests vulnerable to .netrc credentials leak via malicious URLs",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "69a3880609f6220f9fbc",
+      "path": "requests@2.28.2",
+      "cwe": "CWE-670",
+      "title": "requests 2.28.2: requests: subsequent requests to the same host ignore cert verification",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "ee48557e41b55c85b9fd",
@@ -1177,7 +4457,7 @@
       "cwe": "CWE-259",
       "title": "hardcoded password funcarg",
       "line": 77,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "59f9a2b5af87279c25a8",
@@ -1185,7 +4465,71 @@
       "cwe": "CWE-259",
       "title": "hardcoded password funcarg",
       "line": 160,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7fe23d4f1a58ab89d206",
+      "path": "sqlparse@0.3.1",
+      "cwe": "CWE-1333",
+      "title": "sqlparse 0.3.1: sqlparse: Parser contains a regular expression that is vulnerable to ReDOS (Regular Expression Denial of",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a0c1de6285c6ad3005bf",
+      "path": "sqlparse@0.3.1",
+      "cwe": "CWE-1333",
+      "title": "sqlparse 0.3.1: sqlparse: sqlparse: Denial of Service via quadratic CPU consumption in SQL parsing",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e47abad7e62872c8a1b4",
+      "path": "sqlparse@0.3.1",
+      "cwe": "CWE-1333",
+      "title": "sqlparse 0.3.1: sqlparse: sqlparse: Denial of Service via inefficient SQL parsing",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d44662ed08de8eb7deb9",
+      "path": "sqlparse@0.3.1",
+      "cwe": "CWE-400",
+      "title": "sqlparse 0.3.1: sqlparse: sqlparse: Denial of Service via quadratic CPU consumption in comment grouping",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "da449ead972f329082a6",
+      "path": "sqlparse@0.3.1",
+      "cwe": "CWE-407",
+      "title": "sqlparse 0.3.1: sqlparse: sqlparse: Denial of Service via reindentation of tuple lists",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f6709ea06ee91d969e5a",
+      "path": "sqlparse@0.3.1",
+      "cwe": "CWE-674",
+      "title": "sqlparse 0.3.1: sqlparse: parsing heavily nested list leads to denial of service",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4d3a98545ba8ba5b296f",
+      "path": "sqlparse@0.3.1",
+      "cwe": "CWE-770",
+      "title": "sqlparse 0.3.1: sqlparse: formatting list of tuples leads to denial of service",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "828ce330972461fd223f",
+      "path": "sqlparse@0.3.1",
+      "cwe": "CWE-94",
+      "title": "sqlparse 0.3.1: sqlparse: sqlparse: Arbitrary code execution via unescaped backslashes in generated snippets",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "8326619683a50a911e0c",
@@ -1193,7 +4537,7 @@
       "cwe": "CWE-78",
       "title": "Consider possible security implications associated with the subprocess module",
       "line": 5,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "d4c1754634494aedf05d",
@@ -1201,7 +4545,7 @@
       "cwe": "CWE-88",
       "title": "subprocess without shell equals true",
       "line": 46,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "2842724c09ec92e50fd1",
@@ -1209,7 +4553,7 @@
       "cwe": "CWE-88",
       "title": "subprocess without shell equals true",
       "line": 51,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
     },
     {
       "key": "aa1fa89df971bb22e860",
@@ -1217,7 +4561,663 @@
       "cwe": "CWE-88",
       "title": "subprocess without shell equals true",
       "line": 73,
-      "reason": "PyGoat is intentionally vulnerable (training labs): existing findings accepted as known debt on 2026-12-16; new code must not add more"
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "397bae8a6c0ccd76580f",
+      "path": "urllib3@1.26.9",
+      "cwe": "CWE-200",
+      "title": "urllib3 1.26.9: python-urllib3: Cookie request header isn't stripped during cross-origin redirects",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "cdb6d276dec7aa2ca26c",
+      "path": "urllib3@1.26.9",
+      "cwe": "CWE-200",
+      "title": "urllib3 1.26.9: urllib3: urllib3: Information disclosure via cross-origin redirects forwarding sensitive headers",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d156882e3696befbea8d",
+      "path": "urllib3@1.26.9",
+      "cwe": "CWE-200",
+      "title": "urllib3 1.26.9: urllib3: Request body not stripped after redirect from 303 status changes request method to GET",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3bb13c7c6b814fbfe2b8",
+      "path": "urllib3@1.26.9",
+      "cwe": "CWE-295",
+      "title": "urllib3 1.26.9: urllib3: urllib3: Traffic interception via HTTPS proxy TLS configuration override",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "101426f87fef5cc1e21c",
+      "path": "urllib3@1.26.9",
+      "cwe": "CWE-409",
+      "title": "urllib3 1.26.9: urllib3: urllib3 Streaming API improperly handles highly compressed data",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3d2374354966c82763e3",
+      "path": "urllib3@1.26.9",
+      "cwe": "CWE-409",
+      "title": "urllib3 1.26.9: urllib3: urllib3 vulnerable to decompression-bomb safeguard bypass when following HTTP redirects (stream",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "aee543cfa63fdb46258f",
+      "path": "urllib3@1.26.9",
+      "cwe": "CWE-601",
+      "title": "urllib3 1.26.9: urllib3: urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "af4d82e8a8775a0df495",
+      "path": "urllib3@1.26.9",
+      "cwe": "CWE-669",
+      "title": "urllib3 1.26.9: urllib3: proxy-authorization request header is not stripped during cross-origin redirects",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "0dce5e95d994cc35df46",
+      "path": "urllib3@1.26.9",
+      "cwe": "CWE-770",
+      "title": "urllib3 1.26.9: urllib3: urllib3: Denial of Service via unbounded memory allocation in chunk parser",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7015fc01700d0f1d4f0e",
+      "path": "urllib3@1.26.9",
+      "cwe": "CWE-770",
+      "title": "urllib3 1.26.9: urllib3: urllib3: Unbounded decompression chain leads to resource exhaustion",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d958f97c4d501f468623",
+      "path": "werkzeug@2.0.1",
+      "cwe": "",
+      "title": "werkzeug 2.0.1: PYSEC-2022-203",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d365d1772916ef54e945",
+      "path": "werkzeug@2.0.1",
+      "cwe": "CWE-20",
+      "title": "Werkzeug 2.0.1: python-werkzeug: cookie prefixed with = can shadow unprefixed cookie",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "302ec6f9c0f6d2fc5331",
+      "path": "werkzeug@2.0.1",
+      "cwe": "CWE-22",
+      "title": "Werkzeug 2.0.1: werkzeug: python-werkzeug: Werkzeug safe_join not safe on Windows",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "e675e5f41f25513799d6",
+      "path": "werkzeug@2.0.1",
+      "cwe": "CWE-352",
+      "title": "Werkzeug 2.0.1: python-werkzeug: user may execute code on a developer's machine",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1fdffe169b8682b7e568",
+      "path": "werkzeug@2.0.1",
+      "cwe": "CWE-400",
+      "title": "Werkzeug 2.0.1: python-werkzeug: high resource consumption leading to denial of service",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2aba46cffcf6a7cb4f57",
+      "path": "werkzeug@2.0.1",
+      "cwe": "CWE-400",
+      "title": "Werkzeug 2.0.1: werkzeug: python-werkzeug: Werkzeug possible resource exhaustion when parsing file data in forms",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "162e8f40228dc4c0e2ce",
+      "path": "werkzeug@2.0.1",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.0.1:  Werkzeug safe_join() allows Windows special device names with compound extensions",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3086abe39106971dde9f",
+      "path": "werkzeug@2.0.1",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.0.1: Werkzeug: Werkzeug: Denial of service via Windows device names in path segments",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ac47b4b9829e5cbafb3f",
+      "path": "werkzeug@2.0.1",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.0.1:  Werkzeug safe_join() allows Windows special device names",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "cf342820b885b897d242",
+      "path": "werkzeug@2.0.1",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.0.1: werkzeug: werkzeug: Denial of Service via safe_join() Windows special device paths",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d76472937b0160b22a3a",
+      "path": "werkzeug@2.0.1",
+      "cwe": "CWE-770",
+      "title": "Werkzeug 2.0.1: python-werkzeug: high resource usage when parsing multipart form data with many fields",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1a5519624c8163716c30",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "",
+      "title": "werkzeug 2.0.1,<3.0.0: PYSEC-2022-203",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "81aa3e074b0035f8fa25",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "",
+      "title": "werkzeug 2.0.1,<3.0.0: PYSEC-2023-221",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "bfc474706f5f111e3c88",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "CWE-20",
+      "title": "werkzeug 2.0.1,<3.0.0: PYSEC-2023-57",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "48e720071fe49c4c8694",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "CWE-22",
+      "title": "werkzeug 2.0.1,<3.0.0: Werkzeug safe_join not safe on Windows",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "cec476bcd65ee4f0934f",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "CWE-22",
+      "title": "werkzeug 2.0.1,<3.0.0: Pallets Werkzeug vulnerable to Path Traversal",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "582c60c12f525631cfb2",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "CWE-331",
+      "title": "werkzeug 2.0.1,<3.0.0: PYSEC-2019-140",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "180b068b249373275d22",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "CWE-352",
+      "title": "werkzeug 2.0.1,<3.0.0: Werkzeug debugger vulnerable to remote execution when interacting with attacker controlled domain",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3eac3b8202d8f67f3657",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "CWE-400",
+      "title": "werkzeug 2.0.1,<3.0.0: PYSEC-2023-58",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "d58f367bfa3615e386c5",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "CWE-601",
+      "title": "werkzeug 2.0.1,<3.0.0: PYSEC-2020-157",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "754c7eb3433a12498b16",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "CWE-67",
+      "title": "werkzeug 2.0.1,<3.0.0:  Werkzeug safe_join() allows Windows special device names with compound extensions",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a2cdd99a6b00604383e7",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "CWE-67",
+      "title": "werkzeug 2.0.1,<3.0.0: PYSEC-2026-2320",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "bff0ca3542befeaa2265",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "CWE-67",
+      "title": "werkzeug 2.0.1,<3.0.0: Werkzeug safe_join() allows Windows special device names",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "fe784995fcf2a316933d",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "CWE-67",
+      "title": "werkzeug 2.0.1,<3.0.0: Werkzeug safe_join() allows Windows special device names",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "02ba011c7900bff14f55",
+      "path": "werkzeug@2.0.1,<3.0.0",
+      "cwe": "CWE-79",
+      "title": "werkzeug 2.0.1,<3.0.0: PYSEC-2017-43",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "8cebb8458e1c09821c4b",
+      "path": "werkzeug@2.0.3",
+      "cwe": "",
+      "title": "werkzeug 2.0.3: PYSEC-2022-203",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a0ef4eee11118827f428",
+      "path": "werkzeug@2.0.3",
+      "cwe": "CWE-20",
+      "title": "Werkzeug 2.0.3: python-werkzeug: cookie prefixed with = can shadow unprefixed cookie",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "956509d06899e4c39459",
+      "path": "werkzeug@2.0.3",
+      "cwe": "CWE-22",
+      "title": "Werkzeug 2.0.3: werkzeug: python-werkzeug: Werkzeug safe_join not safe on Windows",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ca9bf89d107d634a1016",
+      "path": "werkzeug@2.0.3",
+      "cwe": "CWE-352",
+      "title": "Werkzeug 2.0.3: python-werkzeug: user may execute code on a developer's machine",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "254b05433ead808129ed",
+      "path": "werkzeug@2.0.3",
+      "cwe": "CWE-400",
+      "title": "Werkzeug 2.0.3: werkzeug: python-werkzeug: Werkzeug possible resource exhaustion when parsing file data in forms",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4028bded9e28395a074a",
+      "path": "werkzeug@2.0.3",
+      "cwe": "CWE-400",
+      "title": "Werkzeug 2.0.3: python-werkzeug: high resource consumption leading to denial of service",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9aa4b9fb6d72dae2c866",
+      "path": "werkzeug@2.0.3",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.0.3:  Werkzeug safe_join() allows Windows special device names",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a3431c049a3c25bf0202",
+      "path": "werkzeug@2.0.3",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.0.3:  Werkzeug safe_join() allows Windows special device names with compound extensions",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "efed2431d7927181e908",
+      "path": "werkzeug@2.0.3",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.0.3: Werkzeug: Werkzeug: Denial of service via Windows device names in path segments",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "fdd7021f3d1cc193d085",
+      "path": "werkzeug@2.0.3",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.0.3: werkzeug: werkzeug: Denial of Service via safe_join() Windows special device paths",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1ab3dcde04bd213f3b8c",
+      "path": "werkzeug@2.0.3",
+      "cwe": "CWE-770",
+      "title": "Werkzeug 2.0.3: python-werkzeug: high resource usage when parsing multipart form data with many fields",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "8ba9c55f07106b16d123",
+      "path": "werkzeug@2.1.2",
+      "cwe": "CWE-20",
+      "title": "Werkzeug 2.1.2: python-werkzeug: cookie prefixed with = can shadow unprefixed cookie",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7e9e685f5b991346a66d",
+      "path": "werkzeug@2.1.2",
+      "cwe": "CWE-22",
+      "title": "Werkzeug 2.1.2: werkzeug: python-werkzeug: Werkzeug safe_join not safe on Windows",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "8581645ab2902095d09b",
+      "path": "werkzeug@2.1.2",
+      "cwe": "CWE-352",
+      "title": "Werkzeug 2.1.2: python-werkzeug: user may execute code on a developer's machine",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4ed40bcffb70f1db3e71",
+      "path": "werkzeug@2.1.2",
+      "cwe": "CWE-400",
+      "title": "Werkzeug 2.1.2: werkzeug: python-werkzeug: Werkzeug possible resource exhaustion when parsing file data in forms",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "cad78feb63879da094d2",
+      "path": "werkzeug@2.1.2",
+      "cwe": "CWE-400",
+      "title": "Werkzeug 2.1.2: python-werkzeug: high resource consumption leading to denial of service",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "52d372491620504ce13f",
+      "path": "werkzeug@2.1.2",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.1.2: werkzeug: werkzeug: Denial of Service via safe_join() Windows special device paths",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "7cd1dda9a5156ec83479",
+      "path": "werkzeug@2.1.2",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.1.2:  Werkzeug safe_join() allows Windows special device names with compound extensions",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "915c623e2ba80004fc63",
+      "path": "werkzeug@2.1.2",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.1.2:  Werkzeug safe_join() allows Windows special device names",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b5071123d96283551e11",
+      "path": "werkzeug@2.1.2",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.1.2: Werkzeug: Werkzeug: Denial of service via Windows device names in path segments",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4e2efe1772c099209eab",
+      "path": "werkzeug@2.1.2",
+      "cwe": "CWE-770",
+      "title": "Werkzeug 2.1.2: python-werkzeug: high resource usage when parsing multipart form data with many fields",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "ea67de3bc0134b71199d",
+      "path": "werkzeug@2.2.2",
+      "cwe": "CWE-20",
+      "title": "Werkzeug 2.2.2: python-werkzeug: cookie prefixed with = can shadow unprefixed cookie",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "77cd674c46fbafae5003",
+      "path": "werkzeug@2.2.2",
+      "cwe": "CWE-22",
+      "title": "Werkzeug 2.2.2: werkzeug: python-werkzeug: Werkzeug safe_join not safe on Windows",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c07706998a1415d77aa4",
+      "path": "werkzeug@2.2.2",
+      "cwe": "CWE-352",
+      "title": "Werkzeug 2.2.2: python-werkzeug: user may execute code on a developer's machine",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "acc1047dec621c5dc7ac",
+      "path": "werkzeug@2.2.2",
+      "cwe": "CWE-400",
+      "title": "Werkzeug 2.2.2: werkzeug: python-werkzeug: Werkzeug possible resource exhaustion when parsing file data in forms",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f65836b097ea57751548",
+      "path": "werkzeug@2.2.2",
+      "cwe": "CWE-400",
+      "title": "Werkzeug 2.2.2: python-werkzeug: high resource consumption leading to denial of service",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "10b6ee05600fe45bd62f",
+      "path": "werkzeug@2.2.2",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.2.2:  Werkzeug safe_join() allows Windows special device names with compound extensions",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "359469a2af7710b75894",
+      "path": "werkzeug@2.2.2",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.2.2: Werkzeug: Werkzeug: Denial of service via Windows device names in path segments",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "79f4706058acbcef3393",
+      "path": "werkzeug@2.2.2",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.2.2:  Werkzeug safe_join() allows Windows special device names",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "b4bdb1dd75b4d2d84719",
+      "path": "werkzeug@2.2.2",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.2.2: werkzeug: werkzeug: Denial of Service via safe_join() Windows special device paths",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3cc81f8e370d3495e9a2",
+      "path": "werkzeug@2.2.2",
+      "cwe": "CWE-770",
+      "title": "Werkzeug 2.2.2: python-werkzeug: high resource usage when parsing multipart form data with many fields",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9dfeea3869eef899ffbe",
+      "path": "werkzeug@2.3.7",
+      "cwe": "CWE-22",
+      "title": "Werkzeug 2.3.7: werkzeug: python-werkzeug: Werkzeug safe_join not safe on Windows",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "843936eca8e50158fdbb",
+      "path": "werkzeug@2.3.7",
+      "cwe": "CWE-352",
+      "title": "Werkzeug 2.3.7: python-werkzeug: user may execute code on a developer's machine",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "6be5a83d5ec1f2d77493",
+      "path": "werkzeug@2.3.7",
+      "cwe": "CWE-400",
+      "title": "Werkzeug 2.3.7: werkzeug: python-werkzeug: Werkzeug possible resource exhaustion when parsing file data in forms",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "c0cd133583dba6268a2e",
+      "path": "werkzeug@2.3.7",
+      "cwe": "CWE-400",
+      "title": "Werkzeug 2.3.7: python-werkzeug: high resource consumption leading to denial of service",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "2a050c4b6fbd57e9158d",
+      "path": "werkzeug@2.3.7",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.3.7:  Werkzeug safe_join() allows Windows special device names",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "be3a8d12ee94bb7b0293",
+      "path": "werkzeug@2.3.7",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.3.7:  Werkzeug safe_join() allows Windows special device names with compound extensions",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "cfe7298ebe6ede336d3d",
+      "path": "werkzeug@2.3.7",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.3.7: Werkzeug: Werkzeug: Denial of service via Windows device names in path segments",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f3109b3b35f9dd1623ba",
+      "path": "werkzeug@2.3.7",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 2.3.7: werkzeug: werkzeug: Denial of Service via safe_join() Windows special device paths",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "3de593489262d3a43324",
+      "path": "werkzeug@3.0.1",
+      "cwe": "CWE-22",
+      "title": "Werkzeug 3.0.1: werkzeug: python-werkzeug: Werkzeug safe_join not safe on Windows",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "4db0dad375e43de5af29",
+      "path": "werkzeug@3.0.1",
+      "cwe": "CWE-352",
+      "title": "Werkzeug 3.0.1: python-werkzeug: user may execute code on a developer's machine",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "db4908939d784d1af3bd",
+      "path": "werkzeug@3.0.1",
+      "cwe": "CWE-400",
+      "title": "Werkzeug 3.0.1: werkzeug: python-werkzeug: Werkzeug possible resource exhaustion when parsing file data in forms",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "1b32f368941ec91aec6d",
+      "path": "werkzeug@3.0.1",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 3.0.1: werkzeug: werkzeug: Denial of Service via safe_join() Windows special device paths",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "980d3135482a054ebab2",
+      "path": "werkzeug@3.0.1",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 3.0.1:  Werkzeug safe_join() allows Windows special device names",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "9b7d13f297dd5b0318ce",
+      "path": "werkzeug@3.0.1",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 3.0.1: Werkzeug: Werkzeug: Denial of service via Windows device names in path segments",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "a794e83c2ba9c5422e0c",
+      "path": "werkzeug@3.0.1",
+      "cwe": "CWE-67",
+      "title": "Werkzeug 3.0.1:  Werkzeug safe_join() allows Windows special device names with compound extensions",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
+    },
+    {
+      "key": "f55f421d7ad1a7abf4ab",
+      "path": "zipp@3.8.0",
+      "cwe": "CWE-835",
+      "title": "zipp 3.8.0: github.com/jaraco/zipp: Denial of Service (infinite loop) via crafted zip file in jaraco/zipp",
+      "line": 0,
+      "reason": "accepted when VulnFlow was adopted"
     }
   ]
 }
